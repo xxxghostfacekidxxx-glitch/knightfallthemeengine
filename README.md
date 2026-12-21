@@ -31,7 +31,7 @@ This includes the full Celestial Sanctum family: Celestial Sanctum, Moonology, S
 **Lord Vader is the one and only God-mode authority.** In Theme Engine, Lord Vader maps to the single canonical Knightfall GOD owner identity. No other account, including a former partner/admin identity, receives God-mode powers by display label, legacy rank, or implication.
 
 - Lord Vader alone can manage Theme Engine governance and access, assign/revoke Inquisitors, approve production releases, publish to production, and roll back production releases.
-- Inquisitor is the only collaborator role authorized to change shared site CSS, theme packs, and layout profiles. Inquisitors may edit source and publish isolated previews, but production release requires Lord Vader approval.
+- Inquisitor is the replacement for the former Isis delegated role and retains its full shared-theme authority: edit shared CSS, theme packs and layout profiles; preview; publish; and roll back shared theme releases. Inquisitors do not receive God mode or owner-only controls.
 - Existing account identities, credentials, sessions, and audit principals remain distinct. Never merge people, credentials, sessions, or audit history to implement display titles.
 - Inquisitor is scoped, individually assigned, logged, and revocable. It is not an alias for Lord Vader and does not grant Knightfall God/Admin, Cloudflare, GitHub, private member-data, or Miss Chaos privileges.
 - Ordinary members may choose from the themes and layout profiles made available to them and personalize their own profile using constrained, approved controls. Personal settings affect only that member's profile and never write shared CSS, theme source, global defaults, or another member's settings.
