@@ -20,7 +20,7 @@ At the inspected Knightfall main snapshot and subsequent role-label commits:
 
 ## Compatibility details
 
-The current D1 relationship table remains `ai_handoff_partner`. The API's derived account projection still includes the legacy `is_isis` boolean for compatibility with existing routes and clients. It is not a public role label or a user-editable database column. The new public rank metadata is `rank_name` and `rank_code`.
+The current D1 relationship table remains `ai_handoff_partner`. The API's derived account projection is now `is_inquisitor`, computed from the accepted partnership record, and `is_lord_vader`, computed from the immutable inviter identity. The old `is_isis` projection is no longer returned or accepted as an authorization grant. Public rank metadata is `rank_name` and `rank_code`.
 
 The old `ticker_osiris` and `ticker_isis` setting keys are also retained as internal storage keys while their visible labels are Lord Vader and Inquisitor.
 
