@@ -79,6 +79,6 @@ A member may select an available complete theme without gaining permission to ed
 
 ## Current Knightfall integration status
 
-Knightfall's existing Theme Crew already grants the accepted, server-verified Inquisitor the former Isis shared-theme publishing and rollback capabilities. The current database and API still contain legacy internal identifiers such as `ai_handoff_partner` and `is_isis`; those are compatibility storage/projection names, not user-facing ranks. They will be migrated only with a reviewed compatibility migration that preserves account IDs and audit history.
+Knightfall's existing Theme Crew already grants the accepted, server-verified Inquisitor the complete former Isis delegated permission set, including shared-theme publishing and rollback. This is the intended current policy, not an authorization gap. The canonical active GOD account remains the only Lord Vader identity.
 
-The Theme Engine repository's policy does not silently rename or merge Knightfall's global account roles. Any schema or platform-wide identifier migration must be reviewed against server capability checks, QA identities, staff UI, API policies, task permissions, and historical audit data.
+The current database and API retain internal compatibility identifiers such as `ai_handoff_partner`, `is_isis`, `ticker_osiris`, and `ticker_isis`. These are not user-facing role labels. Do not rename them with blind text replacement; any future cleanup must preserve accepted-partner records, account IDs, sessions, and historical audit events. The existing single accepted-partner slot is sufficient for the current one-Inquisitor arrangement; a multi-Inquisitor system would need a separate explicit assignment model.
