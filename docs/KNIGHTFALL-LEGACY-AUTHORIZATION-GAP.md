@@ -38,8 +38,7 @@ The capability layer was corrected so accepted partnership alone does not grant 
 
 ## Production verification
 
-- Production API deployment completed successfully; Cloudflare's deployed Worker architecture reports the new version at 100%.
 - Cloudflare Pages production successfully deployed the current Lord Vader/Inquisitor UI labels and handoff instructions.
-- Identity QA capability matrix and browser visibility checks passed.
-- Pages release guard passed after the Inquisitor developer-review UI update.
-- Final focused Miss Chaos tests and the full Knightfall smoke/regression run are still being checked; do not treat this document as a substitute for their final results.
+- Earlier Identity QA capability-matrix, Theme Crew, Pages release-guard, focused Miss Chaos, and smoke/regression checks passed before the final canonical-identity hardening.
+- The latest production API deployment for the strict `is_lord_vader` / `is_inquisitor` projection and sole-GOD assignment guard is still pending; the currently deployed Worker is the prior version from 15:27 UTC.
+- Final identity, smoke, and deployment verification must pass on the latest `main` commit before this refactor is marked complete.
