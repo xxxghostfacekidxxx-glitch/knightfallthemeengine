@@ -1,3 +1,5 @@
+> **Expanded audit checkpoint (2026-12-21):** The Knightfall Theme Crew CI ran a whole-repository CSS inventory and passed. It detected **209 CSS files**. The audit artifact is GitHub Actions artifact `17454235440` from workflow run `50836542924`. The file inventory below is the earlier hand-curated starter list only; it is not complete. Merge the full artifact inventory before extraction, preserve route and realm mappings, and do not bulk-delete legacy CSS.
+
 # Initial Knightfall Source Inventory
 
 Inventory checkpoint: 2026-12-21. Source repository: xxxghostfacekidxxx-glitch/Knightfall, default branch main, inspected at commit 7457a7fa938b663d67a1cb85db2c27efee555b20.
