@@ -26,14 +26,17 @@ This includes the full Celestial Sanctum family: Celestial Sanctum, Moonology, S
 3. Shadow Work: introspective darker editorial surfaces and guided-workspace layouts.
 4. Celestial Unified: shared visual grammar with selectable Sanctum, Moonology, and Shadow Work layout variants.
 
-## Governance
+## Governance and authority
 
-- Lord Vader is the only privileged Theme Engine maintainer role. It alone can manage access, change governance, approve production releases, publish, and roll back.
-- Former Osiris and Isis labels are replaced in Theme Engine UI by Lord Vader. Existing distinct account identities and audit principals must remain separate internally; never merge people, credentials, sessions, or audit history.
-- Inquisitor is a selectable collaborator role. It is scoped, individually assigned, logged, and revocable. It is not an alias for Lord Vader.
-- Inquisitor defaults to read/review access. Editing, preview publishing, and production release are separate capabilities.
-- Only Lord Vader can grant/revoke Inquisitor assignments and approve production publishing.
-- Every privileged action is enforced server-side and audited.
+**Lord Vader is the one and only God-mode authority.** In Theme Engine, Lord Vader maps to the single canonical Knightfall GOD owner identity. No other account, including a former partner/admin identity, receives God-mode powers by display label, legacy rank, or implication.
+
+- Lord Vader alone can manage Theme Engine governance and access, assign/revoke Inquisitors, approve production releases, publish to production, and roll back production releases.
+- Inquisitor is the only collaborator role authorized to change shared site CSS, theme packs, and layout profiles. Inquisitors may edit source and publish isolated previews, but production release requires Lord Vader approval.
+- Existing account identities, credentials, sessions, and audit principals remain distinct. Never merge people, credentials, sessions, or audit history to implement display titles.
+- Inquisitor is scoped, individually assigned, logged, and revocable. It is not an alias for Lord Vader and does not grant Knightfall God/Admin, Cloudflare, GitHub, private member-data, or Miss Chaos privileges.
+- Ordinary members may choose from the themes and layout profiles made available to them and personalize their own profile using constrained, approved controls. Personal settings affect only that member's profile and never write shared CSS, theme source, global defaults, or another member's settings.
+- No arbitrary member-authored CSS, scripts, or HTML. Personal appearance settings use validated tokens and allow-listed options.
+- All authorization is enforced server-side and audited. Hiding controls in the UI is not security.
 
 ## Integration contract
 
