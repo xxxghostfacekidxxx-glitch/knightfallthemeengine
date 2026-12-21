@@ -6,13 +6,13 @@ All styling authored for Knightfall production experiences is owned by the Knigh
 
 Knightfall application source must not add new standalone CSS files, inline style blocks for visual presentation, inline visual declarations, runtime-injected visual CSS outside the engine, or page-specific visual overrides that bypass the theme/layout manifest.
 
-Only Lord Vader and explicitly assigned Inquisitors may change shared site CSS, theme packs, design tokens, layout profiles, or shared manifests. Inquisitors may author and preview changes; only Lord Vader may approve and publish production releases.
+Only Lord Vader and the accepted, server-verified Inquisitor may change shared site CSS, theme packs, design tokens, layout profiles, or shared manifests. Inquisitor retains the former Isis shared-theme publishing and rollback capabilities. Lord Vader alone manages Inquisitor assignments and God-mode governance.
 
 ## Member personalization rule
 
 Every member may select an available theme/layout and adjust the profile appearance controls the site exposes. These controls are profile-scoped, stored as member preferences, and resolved as safe token overrides.
 
-Members must not be given a raw CSS editor. Never persist member input as stylesheet text, CSS selectors, arbitrary property names, URLs, markup, or executable code. Validate values against a strict schema and allow-list. Profile preference writes must be scoped to the authenticated member ID on the server, not an ID supplied by the client.
+Members must not be given a raw CSS editor. Never persist member input as stylesheet text, CSS selectors, arbitrary property names, URLs, markup, or executable code. Profile preference writes must be scoped to the authenticated member ID on the server, not an ID supplied by the client.
 
 ## Allowed exceptions
 
