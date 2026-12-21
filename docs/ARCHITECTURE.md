@@ -9,19 +9,30 @@ Knightfall owns routes, page semantics, feature behavior, application state, for
 ## Runtime model
 
 1. Theme Engine builds immutable, versioned assets and a manifest.
-2. Knightfall loads a pinned, approved theme version and layout profile.
+2. Knightfall loads a pinned, Lord-Vader-approved theme version and layout profile.
 3. Runtime resolves the member's realm and selected theme/layout combination.
 4. Compatibility is validated before applying presentation.
-5. Failed theme loads fall back to the last known-good release.
-6. Theme selection and publishing events are audited with actor, scope, version, and timestamp.
+5. A member's approved profile preferences are layered over the selected theme as validated, allow-listed tokens only.
+6. Failed theme loads fall back to the last known-good release.
+7. Theme selection, profile preference changes, authoring, preview, and publishing events are audited with actor, scope, version, and timestamp.
 
-No arbitrary user CSS, unsanitized HTML, or executable theme scripts are accepted.
+No arbitrary user CSS, unsanitized HTML, remote stylesheet URL, or executable theme script is accepted.
 
 ## Three independent dimensions
 
 A theme describes visual language. A layout profile describes presentation structure and density. A realm defines feature information architecture.
 
 Realm + Theme + Layout Profile = Rendered Experience.
+
+Member profile preferences are a fourth, restricted personalization layer. They may adjust only approved tokens and options for the authenticated member's own profile. They cannot alter the shared theme, shared layout definitions, global defaults, or another member's view.
+
+## Authorization boundary
+
+- Lord Vader is the sole God-mode authority and maps to the canonical active Knightfall GOD identity.
+- Inquisitors are explicitly assigned collaborators allowed to edit shared CSS, themes, and layout profiles and to publish isolated previews.
+- Only Lord Vader can approve/publish production releases, roll back production, or manage Inquisitor assignments.
+- All other members are read/select users for shared themes and write only their own constrained profile preferences.
+- Role checks are server-side. UI visibility is never treated as authorization.
 
 ## Proposed package structure
 
@@ -38,6 +49,8 @@ tests/
   css-ownership/
   accessibility/
   visual/
+  governance/
+  profile-preferences/
 
 This is a target structure, not a claim that extraction is complete.
 
