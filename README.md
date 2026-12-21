@@ -30,10 +30,10 @@ This includes the full Celestial Sanctum family: Celestial Sanctum, Moonology, S
 
 **Lord Vader is the one and only God-mode authority.** In Theme Engine, Lord Vader maps to the single canonical Knightfall GOD owner identity. No other account, including a former partner/admin identity, receives God-mode powers by display label, legacy rank, or implication.
 
-- Lord Vader alone can manage Theme Engine governance and access, assign/revoke Inquisitors, approve production releases, publish to production, and roll back production releases.
+- Lord Vader alone holds God-mode governance, manages Inquisitor assignments, and retains all owner-only Knightfall powers. Inquisitors retain the former Isis delegated Theme Crew rights, including production theme publishing and rollback.
 - Inquisitor is the replacement for the former Isis delegated role and retains its full shared-theme authority: edit shared CSS, theme packs and layout profiles; preview; publish; and roll back shared theme releases. Inquisitors do not receive God mode or owner-only controls.
 - Existing account identities, credentials, sessions, and audit principals remain distinct. Never merge people, credentials, sessions, or audit history to implement display titles.
-- Inquisitor is scoped, individually assigned, logged, and revocable. It is not an alias for Lord Vader and does not grant Knightfall God/Admin, Cloudflare, GitHub, private member-data, or Miss Chaos privileges.
+- Inquisitor is the existing accepted partner plus active administrator, resolved server-side, logged, and revocable. It is not an alias for Lord Vader and does not grant God mode, owner-only controls, Cloudflare/GitHub administration, or unrestricted private member-data access.
 - Ordinary members may choose from the themes and layout profiles made available to them and personalize their own profile using constrained, approved controls. Personal settings affect only that member's profile and never write shared CSS, theme source, global defaults, or another member's settings.
 - No arbitrary member-authored CSS, scripts, or HTML. Personal appearance settings use validated tokens and allow-listed options.
 - All authorization is enforced server-side and audited. Hiding controls in the UI is not security.
