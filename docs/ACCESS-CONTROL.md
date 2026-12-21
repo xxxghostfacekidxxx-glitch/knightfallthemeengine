@@ -2,44 +2,45 @@
 
 ## Authority model
 
-Lord Vader is the one and only God-mode authority for Theme Engine. This role maps to the single canonical Knightfall GOD owner identity. No former partner, administrator, collaborator, or alternate account becomes Lord Vader through a display label or legacy permission.
+**Lord Vader is the one and only God-mode authority.** This title maps to the single canonical, active Knightfall GOD account. No alternate account, former partner, administrator, collaborator, display name, or legacy flag can become Lord Vader or inherit God mode.
 
-Keep each person's internal account ID, credentials, sessions, role records, and audit principal separate. A display title must never merge identities or histories.
+**Inquisitor replaces the former Isis delegated partner rank.** The accepted Inquisitor retains the complete former Isis delegated permission set. This includes the existing delegated development-lead and project powers, shared task/notes workflows, QA account operations, approved admin and Eye of Chaos workflows, and Theme Crew authoring, preview, publish, and rollback. It does not include God mode or owner-only controls.
+
+Internal account IDs, credentials, sessions, accepted-partner records, and audit principals remain separate and immutable. Renaming a displayed rank must never merge identities or rewrite historical audit events.
 
 ## Lord Vader
 
-Lord Vader has full Theme Engine authority:
-- Read and change all engine source, CSS, theme packs, tokens, layout profiles, manifests, and integration settings.
-- Grant, scope, suspend, and revoke Inquisitor assignments.
-- Publish and roll back production theme releases.
-- Roll back production releases and change governance.
+Lord Vader has the sole GOD authority:
+- Full Theme Engine source, CSS, theme packs, tokens, layout profiles, manifests, and integration settings.
+- Grant, scope, suspend, and revoke Inquisitor access.
+- Owner-level Knightfall controls, private vault, owner mailbox, Eye of Horus, and other explicitly GOD-only capabilities.
+- Full production theme publishing and rollback authority.
 - Review all audit and security events.
 
-Only the canonical GOD identity may satisfy Lord Vader authorization. Never authorize by client-supplied title, username, email, public profile label, or a legacy Isis/Osiris flag alone.
+Resolve Lord Vader only from the authenticated, active canonical Knightfall GOD account. Never authorize by client-supplied title, username, email, public profile label, or a legacy Osiris string.
 
 ## Inquisitor
 
-Inquisitor is the only collaborator role that can change shared Knightfall styling.
+Inquisitor is the only delegated collaborator rank. It replaces the accepted Isis rank and retains its full existing delegated permissions.
 
-Default Inquisitor capabilities:
-- Read Theme Engine source and documentation.
-- Edit shared CSS, design tokens, theme packs, layout profiles, and manifests.
-- Create commits or proposed changes.
-- Build and publish isolated previews.
-- Review compatibility, accessibility, visual regression, and audit reports.
+In Theme Engine, Inquisitors may:
+- Read and change shared Theme Engine source, CSS, design tokens, theme packs, layout profiles, and manifests.
+- Create commits and proposed changes.
+- Build and publish previews.
+- Publish shared production theme releases and roll them back.
+- Use the former Isis delegated Theme Crew and approved project workflows.
 
-Inquisitors cannot:
-- Approve or publish production releases.
-- Roll back production releases.
-- Grant/revoke roles or change governance.
-- Change Knightfall identity, member permissions, or business logic.
-- Access Cloudflare administration, GitHub organization administration, production secrets, private member data, or Miss Chaos memories by virtue of this role.
+Inquisitors do not:
+- Receive GOD mode, owner identity, or owner-only controls.
+- Grant/revoke other Inquisitors or change the canonical GOD account.
+- Transfer ownership, change root-role governance, or access owner-only vault/mailbox controls.
+- Gain Cloudflare or GitHub organization administration, production secrets, or unrestricted private member data solely from the Inquisitor title.
 
-An Inquisitor assignment is explicit, per account, scoped, logged, revocable, and granted only by Lord Vader. The role must not be automatically inherited from administrator, moderator, creator, former Isis/Osiris rank, or GitHub repository access. GitHub repository permissions are a separate control and must be aligned deliberately.
+The existing accepted partnership record plus active administrator status remains the source of the delegated Inquisitor grant during this compatibility phase. It is resolved server-side; a public title or client-provided flag is never sufficient.
 
 ## Member profile customization
 
-All ordinary members may use the theme and layout options that the site makes available to them, including approved profile-level appearance preferences such as theme selection, accent palette, contrast, density, and supported layout choices.
+All ordinary members may select any theme and layout profile made available to them and adjust approved profile appearance preferences, including supported accent palette, contrast, density, and layout options.
 
 These preferences:
 - Are stored as member-owned profile settings.
@@ -58,29 +59,26 @@ A member may select an available complete theme without gaining permission to ed
 | Change own approved profile appearance settings | Yes | Yes | Yes |
 | Edit shared site CSS and theme source | Yes | Yes | No |
 | Edit shared layout profiles and manifests | Yes | Yes | No |
-| Build/publish isolated preview | Yes | Yes | No |
-| Approve/publish production theme release | Yes | Yes | No |
-| Roll back production theme release | Yes | Yes | No |
-| Change God-mode governance/owner controls | Yes | No | No |
-| Change God-mode governance/owner controls | Yes | No | No |
-| Change governance or integration secrets | Yes | No | No |
+| Build/publish previews | Yes | Yes | No |
+| Publish shared production theme release | Yes | Yes | No |
+| Roll back shared production theme release | Yes | Yes | No |
+| Grant/revoke Inquisitors | Yes | No | No |
+| Change GOD-mode governance/owner controls | Yes | No | No |
 
 ## Enforcement requirements
 
 - Enforce every capability in server-side API/service handlers and release pipelines.
-- Deny by default when identity, assignment, scope, or status is missing or ambiguous.
+- Deny by default when identity, accepted partnership, scope, or account status is missing or ambiguous.
 - Resolve Lord Vader from the canonical active GOD identity, never a UI string.
-- Resolve Inquisitor from an explicit active assignment linked to the authenticated account.
+- Resolve Inquisitor from the server-verified accepted partner record plus active administrator status.
 - Separate profile-preference endpoints from shared-theme authoring endpoints.
 - Validate profile values against a strict schema and token allow-list.
 - Record actor ID, action, target, scope, before/after version, result, and timestamp in an append-only audit trail.
-- Test negative cases: ordinary admin, moderator, creator, former Isis/Osiris flag, suspended user, forged title, and unassigned collaborator must all fail shared-theme write checks.
+- Test negative cases: ordinary admin, moderator, creator, unaccepted invite, revoked partner, suspended user, forged title, and member attempts to edit another profile must all fail shared-theme write checks.
 - Test that ordinary members can update only their own profile preferences and cannot affect any other profile or shared asset.
 
 ## Current Knightfall integration status
 
-The target policy above is documented but is not yet active end-to-end in Knightfall's legacy Theme Crew. Its current main-branch Worker still grants the former accepted Isis partner shared-theme access. See [Knightfall Legacy Authorization Gap](KNIGHTFALL-LEGACY-AUTHORIZATION-GAP.md) for the verified source paths and controlled migration requirements. Do not claim the legacy system is compliant until the assignment-backed Inquisitor checks and negative tests are deployed.
+Knightfall's existing Theme Crew already grants the accepted, server-verified Inquisitor the former Isis shared-theme publishing and rollback capabilities. The current database and API still contain legacy internal identifiers such as `ai_handoff_partner` and `is_isis`; those are compatibility storage/projection names, not user-facing ranks. They will be migrated only with a reviewed compatibility migration that preserves account IDs and audit history.
 
-## Migration compatibility
-
-The Theme Engine policy does not silently rename or merge Knightfall's global roles. Any Knightfall-wide role change must be separately reviewed against server capability checks, QA identities, staff UI, API policies, task permissions, and historical audit data. Existing legacy capabilities must not leak into Theme Engine authorization.
+The Theme Engine repository's policy does not silently rename or merge Knightfall's global account roles. Any schema or platform-wide identifier migration must be reviewed against server capability checks, QA identities, staff UI, API policies, task permissions, and historical audit data.
