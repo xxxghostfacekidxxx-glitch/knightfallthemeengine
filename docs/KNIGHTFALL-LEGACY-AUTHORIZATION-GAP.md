@@ -1,35 +1,35 @@
-# Knightfall Legacy Authorization Gap
+# Knightfall Inquisitor Authorization Compatibility
 
-**Status: identified; migration required before Theme Engine cutover.**
+**Status: existing delegated access retained; public naming and capability rank updated.**
 
-The Theme Engine governance contract now defines the target model:
-- Lord Vader: the one and only God-mode authority, mapped to the canonical active Knightfall GOD identity.
-- Inquisitor: an explicitly assigned collaborator who can edit shared CSS/themes and create isolated previews, but cannot publish production.
-- Members: may select approved themes and adjust only their own allow-listed profile preferences.
+The agreed authority model is:
+- Lord Vader: the one and only God-mode authority, mapped to the canonical active Knightfall GOD account.
+- Inquisitor: the former accepted Isis partner rank under its new display name. It retains the complete former delegated permission set, including Theme Crew authoring, publishing, and rollback.
+- Members: may select approved themes and update only their own allow-listed profile preferences.
 
-## Verified legacy behavior in Knightfall main
+## Verified Knightfall implementation
 
-At the inspected Knightfall main snapshot `7457a7fa938b663d67a1cb85db2c27efee555b20`:
+At the inspected Knightfall main snapshot and subsequent role-label commits:
 
-- `backend/src/staff-capabilities.js` sets `can_theme_forge` and `can_publish_theme` to `god || isis`.
-- `backend/src/theme-crew.js` allows either the GOD/Eye-of-Horus identity or the server-verified accepted Isis partner to access Theme Crew status and mutation endpoints.
-- `backend/src/theme-crew.test.mjs`, `backend/src/staff-capabilities.test.mjs`, and `scripts/role-visibility.test.mjs` explicitly encode that former delegated access.
-- `public/theme-crew.html` and `docs/THEME-CREW-RUNBOOK.md` describe the old Osiris/Isis access model.
-- Theme Crew currently publishes allow-listed presets and global interface options into Knightfall's existing D1 `site_settings` records. It is not yet the standalone Theme Engine package.
+- `backend/src/staff-capabilities.js` now exposes `rank_name: "Lord Vader"` / `rank_code: "lord_vader"` for the active GOD account.
+- The accepted partner with active administrator status now receives `rank_name: "Inquisitor"` / `rank_code: "inquisitor"`.
+- The Inquisitor retains the former delegated capabilities: development lead, shared handoff/task access, QA account management, approved Eye of Chaos workflows, Theme Crew authoring, publishing, and rollback.
+- `backend/src/theme-crew.js` authorizes the canonical active GOD identity or the server-verified accepted admin partner. The Inquisitor can publish and roll back; this is intentional and matches the former Isis permission set.
+- `public/nav.js`, Theme Crew, Admin, Miss Chaos private-workspace labels, leadership ticker labels, and current role documentation now display Lord Vader and Inquisitor.
+- The canonical GOD checks remain separate. The Inquisitor cannot access GOD-only Eye of Horus, private vault, owner mailbox, owner master controls, or Inquisitor assignment governance.
 
-This means the target Lord Vader/Inquisitor policy is **not yet enforced end-to-end by the legacy Knightfall Theme Crew**. Do not treat the new repository's documentation as proof that the live Worker has already changed.
+## Compatibility details
 
-## Required migration
+The current D1 relationship table remains `ai_handoff_partner`. The API's derived account projection still includes the legacy `is_isis` boolean for compatibility with existing routes and clients. It is not a public role label or a user-editable database column. The new public rank metadata is `rank_name` and `rank_code`.
 
-1. Implement a dedicated Theme Engine collaborator assignment record, keyed by immutable Knightfall user ID, with active/revoked status, explicit scopes, grantor ID, timestamps, and audit history.
-2. Resolve Lord Vader only from the authenticated active canonical GOD account. Never infer it from a username, public title, old Isis flag, or client payload.
-3. Resolve Inquisitor only from an active explicit assignment. Do not inherit it from admin, moderator, creator, accepted-partner, or GitHub access.
-4. Split shared-theme authoring/preview capabilities from production approval/publish/rollback. Inquisitor may author and preview; Lord Vader alone approves and publishes production.
-5. Keep ordinary profile preference writes on a separate endpoint and schema. Derive the target member ID from the authenticated session. Validate values against approved theme IDs and allow-listed tokens. Never accept raw CSS or selectors.
-6. Update backend API checks before UI labels. Then update Theme Crew UI, navigation visibility, docs, tests, and audit events.
-7. Add negative tests for former Isis partner, ordinary admin, moderator, creator, suspended user, forged public title, unassigned collaborator, revoked Inquisitor, and member attempts to edit another profile.
-8. Deploy only after the database migration is explicitly reviewed/applied, Worker tests pass, and QA confirms Lord Vader/Inquisitor/member boundaries.
+The old `ticker_osiris` and `ticker_isis` setting keys are also retained as internal storage keys while their visible labels are Lord Vader and Inquisitor.
 
-## Production safety
+Do not rename these storage keys or the relationship table with a blind text replacement. If a future cleanup changes them, use an additive, reviewed migration and preserve accepted-partner records, account IDs, sessions, and historical audit entries.
 
-Do not silently change or apply the production D1 schema as part of CSS extraction. Do not remove the legacy access path until the replacement assignment check is deployed and verified. Until cutover, treat the legacy Theme Crew as a known policy mismatch requiring a controlled authorization migration.
+## Future expansion
+
+The existing partner table is a single accepted-partner slot and correctly represents the current one-Inquisitor model. A separate multi-Inquisitor assignment table is not required for this current arrangement. If Knightfall later supports multiple Inquisitors, introduce explicit per-user assignments with scope, grantor, active/revoked status, timestamps, and append-only audit history.
+
+## Production verification
+
+The role-label/backend update was committed to Knightfall main. The production API deployment workflow completed successfully, and the Cloudflare Pages production deployment for main completed successfully. Focused smoke/regression and Theme Crew checks are being tracked separately; do not treat this document as a substitute for their final results.
