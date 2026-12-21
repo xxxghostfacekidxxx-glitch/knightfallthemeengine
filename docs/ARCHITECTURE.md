@@ -30,7 +30,7 @@ Member profile preferences are a fourth, restricted personalization layer. They 
 
 - Lord Vader is the sole God-mode authority and maps to the canonical active Knightfall GOD identity.
 - Inquisitors are explicitly assigned collaborators allowed to edit shared CSS, themes, and layout profiles and to publish isolated previews.
-- Only Lord Vader can approve/publish production releases, roll back production, or manage Inquisitor assignments.
+- Lord Vader alone holds God mode and manages Inquisitor assignments. Inquisitors inherit former Isis shared-theme publishing and rollback capabilities.
 - All other members are read/select users for shared themes and write only their own constrained profile preferences.
 - Role checks are server-side. UI visibility is never treated as authorization.
 
