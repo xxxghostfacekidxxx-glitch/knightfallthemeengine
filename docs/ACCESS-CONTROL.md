@@ -11,7 +11,7 @@ Keep each person's internal account ID, credentials, sessions, role records, and
 Lord Vader has full Theme Engine authority:
 - Read and change all engine source, CSS, theme packs, tokens, layout profiles, manifests, and integration settings.
 - Grant, scope, suspend, and revoke Inquisitor assignments.
-- Approve production releases and publish to production.
+- Publish and roll back production theme releases.
 - Roll back production releases and change governance.
 - Review all audit and security events.
 
@@ -59,10 +59,10 @@ A member may select an available complete theme without gaining permission to ed
 | Edit shared site CSS and theme source | Yes | Yes | No |
 | Edit shared layout profiles and manifests | Yes | Yes | No |
 | Build/publish isolated preview | Yes | Yes | No |
-| Approve production release | Yes | No | No |
-| Publish production theme release | Yes | No | No |
-| Roll back production release | Yes | No | No |
-| Grant/revoke Inquisitors | Yes | No | No |
+| Approve/publish production theme release | Yes | Yes | No |
+| Roll back production theme release | Yes | Yes | No |
+| Change God-mode governance/owner controls | Yes | No | No |
+| Change God-mode governance/owner controls | Yes | No | No |
 | Change governance or integration secrets | Yes | No | No |
 
 ## Enforcement requirements
