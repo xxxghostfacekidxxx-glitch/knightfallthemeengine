@@ -30,6 +30,16 @@ Do not rename these storage keys or the relationship table with a blind text rep
 
 The existing partner table is a single accepted-partner slot and correctly represents the current one-Inquisitor model. A separate multi-Inquisitor assignment table is not required for this current arrangement. If Knightfall later supports multiple Inquisitors, introduce explicit per-user assignments with scope, grantor, active/revoked status, timestamps, and append-only audit history.
 
+## Current account assignment and suspension
+
+The live D1 check found exactly one active GOD account, one accepted-partner slot, and **zero active Inquisitor accounts**. The accepted partner's account is currently an active standard Member, consistent with the owner's earlier suspension instruction. The accepted partnership record is retained for history, but the account does not receive Inquisitor capabilities while its role is Member.
+
+The capability layer was corrected so accepted partnership alone does not grant shared handoff read/write access after demotion. Inquisitor requires both the accepted partner record and active Administrator status. The member can still use ordinary member features and profile-only theme customization. The account was not promoted or reactivated.
+
 ## Production verification
 
-The role-label/backend update was committed to Knightfall main. The production API deployment workflow completed successfully, and the Cloudflare Pages production deployment for main completed successfully. Focused smoke/regression and Theme Crew checks are being tracked separately; do not treat this document as a substitute for their final results.
+- Production API deployment completed successfully; Cloudflare's deployed Worker architecture reports the new version at 100%.
+- Cloudflare Pages production successfully deployed the current Lord Vader/Inquisitor UI labels and handoff instructions.
+- Identity QA capability matrix and browser visibility checks passed.
+- Pages release guard passed after the Inquisitor developer-review UI update.
+- Final focused Miss Chaos tests and the full Knightfall smoke/regression run are still being checked; do not treat this document as a substitute for their final results.
