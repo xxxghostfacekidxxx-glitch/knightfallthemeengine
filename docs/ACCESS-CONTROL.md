@@ -77,6 +77,10 @@ A member may select an available complete theme without gaining permission to ed
 - Test negative cases: ordinary admin, moderator, creator, former Isis/Osiris flag, suspended user, forged title, and unassigned collaborator must all fail shared-theme write checks.
 - Test that ordinary members can update only their own profile preferences and cannot affect any other profile or shared asset.
 
+## Current Knightfall integration status
+
+The target policy above is documented but is not yet active end-to-end in Knightfall's legacy Theme Crew. Its current main-branch Worker still grants the former accepted Isis partner shared-theme access. See [Knightfall Legacy Authorization Gap](KNIGHTFALL-LEGACY-AUTHORIZATION-GAP.md) for the verified source paths and controlled migration requirements. Do not claim the legacy system is compliant until the assignment-backed Inquisitor checks and negative tests are deployed.
+
 ## Migration compatibility
 
 The Theme Engine policy does not silently rename or merge Knightfall's global roles. Any Knightfall-wide role change must be separately reviewed against server capability checks, QA identities, staff UI, API policies, task permissions, and historical audit data. Existing legacy capabilities must not leak into Theme Engine authorization.
