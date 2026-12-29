@@ -1,0 +1,10 @@
+/* Extracted from public/account.html, style block 1; Knightfall source snapshot. */
+.account-deletion{margin-top:2rem;padding:1.1rem;border:1px solid #9652a6;border-radius:12px;background:#1b1024}
+    .account-deletion h2{margin:.2rem 0 .7rem;color:#c7a77c;font-size:1.25rem}
+    .account-deletion p{color:#bbb;line-height:1.65}
+    .account-deletion form{display:grid;gap:.7rem;margin:1rem 0}
+    .account-deletion label{font-size:.9rem;color:#ddd}
+    .account-deletion input[type=password]{width:100%;box-sizing:border-box;padding:.8rem;border-radius:8px;border:1px solid #64447c;background:#080808;color:#fff;font:inherit}
+    .account-deletion .delete-confirm{display:flex;gap:.6rem;align-items:flex-start}
+    .account-deletion .delete-confirm input{margin-top:.35rem}
+    .account-deletion button:disabled{opacity:.55;cursor:wait}

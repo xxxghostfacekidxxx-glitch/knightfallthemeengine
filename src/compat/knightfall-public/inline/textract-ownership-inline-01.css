@@ -1,0 +1,7 @@
+/* Extracted from public/textract-ownership.html, style block 1; Knightfall source snapshot. */
+body{background:#100b14;color:#eee4df;font-family:system-ui,sans-serif}
+main{width:min(900px,94vw);margin:2rem auto 5rem}
+.panel{background:#1b1620;border:1px solid #806a61;border-radius:16px;padding:clamp(1rem,3vw,2rem);margin:1rem 0}
+h1,h2{color:#e6bc78}p,li{line-height:1.65}a{color:#f1c987}code{overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.65rem;border-bottom:1px solid #51434c;vertical-align:top}
+@media(max-width:600px){table{font-size:.88rem}th,td{padding:.45rem}}

@@ -1,0 +1,2 @@
+/* Extracted from public/analytics-preferences.html, style block 1; Knightfall source snapshot. */
+.pref-shell{width:min(760px,94%);margin:2rem auto 4rem}.pref-panel{border:1px solid var(--kf-line,#665);border-radius:16px;background:var(--kf-card,#1c1822);padding:1.2rem}.pref-panel p{color:var(--kf-muted,#aaa);line-height:1.6}.pref-actions{display:flex;gap:.6rem;flex-wrap:wrap}.pref-actions button{padding:.7rem 1rem;border:1px solid var(--kf-line,#665);border-radius:10px;background:var(--kf-accent,#8c526e);color:white}.pref-actions .secondary{background:transparent}
