@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "kind": "verbatim-compatibility-import",
+  "sourceRepository": "xxxghostfacekidxxx-glitch/Knightfall",
+  "sourceRef": "main",
+  "sourceCommit": "8d0bd2735b09406edb13c0c5a246ec660055284b",
+  "sourceDirectory": "public/",
+  "importedAt": "2026-12-29",
+  "stylesheetCount": 121,
+  "totalBytes": 1337159,
+  "destination": "src/compat/knightfall-public/",
+  "files": [
+    {
+      "path": "account.css",
+      "sourceBlobSha": "c05a5f5727309aa3b1b593ecb8838c2f9ced540e",
+      "size": 6744
+    },
+    {
+      "path": "admin-command-center.css",
+      "sourceBlobSha": "b649f558c55add8c027a4ed10a86ea98ae7a3115",
+      "size": 2815
+    },
+    {
+      "path": "admin.css",
+      "sourceBlobSha": "0b95ca3367adfad99a095a5e481b76c42f161481",
+      "size": 19303
+    },
+    {
+      "path": "ai-handoff.css",
+      "sourceBlobSha": "cdf27efedee4be733120a03a1eafeddff67ac329",
+      "size": 13068
+    },
+    {
+      "path": "alien-eyes-workspace.css",
+      "sourceBlobSha": "f9a08b52f5f8d2bec1102a3ab8bf3be8f0454bfc",
+      "size": 2040
+    },
+    {
+      "path": "arcade-cabinet-ui.css",
+      "sourceBlobSha": "332d5c8396f10cccf248f12aebf2d59710f3f3c0",
+      "size": 1688
+    },
+    {
+      "path": "arcade-catalog.css",
+      "sourceBlobSha": "58a0b863b602b19ea85046f2d7b55e5ee5bbd430",
+      "size": 5518
+    },
+    {
+      "path": "arcade-chat.css",
+      "sourceBlobSha": "02b600ea3f7e3d1752d34d3f60980b8e8544a817",
+      "size": 2544
+    },
+    {
+      "path": "arcade-leaderboards.css",
+      "sourceBlobSha": "139cc4e1881beb1377e78738ec6132f3bc8b31e1",
+      "size": 3838
+    },
+    {
+      "path": "arcade-polish.css",
+      "sourceBlobSha": "3593e6a19644a6dfcea82b392d5fc064d9666143",
+      "size": 38990
+    },
+    {
+      "path": "auth.css",
+      "sourceBlobSha": "74e9fe896d693af684fafc194125674b2acacf19",
+      "size": 3770
+    },
+    {
+      "path": "avatar-studio.css",
+      "sourceBlobSha": "28f2fbba8822536212b94658c1ed57c6918839c6",
+      "size": 29283
+    },
+    {
+      "path": "bot-creator-pro.css",
+      "sourceBlobSha": "053f2242930f96f625267b38798df5069e6c59d9",
+      "size": 2587
+    },
+    {
+      "path": "bot-public.css",
+      "sourceBlobSha": "779c60310acd253f1a6e4da7151c136cf5358796",
+      "size": 3756
+    },
+    {
+      "path": "bot-starter-chat.css",
+      "sourceBlobSha": "ccc2b40a359f21ef9d20e42cf5a6263df7cec019",
+      "size": 3749
+    },
+    {
+      "path": "bots-starter.css",
+      "sourceBlobSha": "44aa4d549ffb15e33b6cf2e92cbfe92d5065a95a",
+      "size": 6686
+    },
+    {
+      "path": "card-deck-skins.css",
+      "sourceBlobSha": "3f94c5cf0ce1903c6be3ebbff2c01dd405e15ad0",
+      "size": 53505
+    },
+    {
+      "path": "celestial-sanctum-theme.css",
+      "sourceBlobSha": "c260a32d6365ef3c894c31fa729baf09e210613e",
+      "size": 32081
+    },
+    {
+      "path": "celestial-sanctum.css",
+      "sourceBlobSha": "28a733476e02b171a245584ca54ce92bac0f2592",
+      "size": 9894
+    },
+    {
+      "path": "celestial-theme-presets.css",
+      "sourceBlobSha": "c0ce916e323f596d16c40f59d1213170fa07581c",
+      "size": 3665
+    },
+    {
+      "path": "chaos-cartridge-theme.css",
+      "sourceBlobSha": "8faa5f4b4e603ca5fc939841faa6ae5f4ff77b5a",
+      "size": 3075
+    },
+    {
+      "path": "chaos-chat-image-picker.css",
+      "sourceBlobSha": "157ee3f37403544a6ddf0d3ffdc3abb568adbee1",
+      "size": 2333
+    },
+    {
+      "path": "chaos-code-studio.css",
+      "sourceBlobSha": "6e16e7501916c689f3ce5104383d3415b5bdaca8",
+      "size": 7382
+    },
+    {
+      "path": "chaos-crucible.css",
+      "sourceBlobSha": "b52652db95c7c49b6740061e60562f486de0aa47",
+      "size": 14407
+    },
+    {
+      "path": "chaos-forge.css",
+      "sourceBlobSha": "28a717958ace268676b3b7baf8c81c2309493b25",
+      "size": 6661
+    },
+    {
+      "path": "chaos-glitch.css",
+      "sourceBlobSha": "5dbbf769f47bfa59a380c9d6794e1ef92e27be29",
+      "size": 3995
+    },
+    {
+      "path": "chaos-transcriber.css",
+      "sourceBlobSha": "def11aeaa23a7609b2432dd0ecbbec119153e050",
+      "size": 1212
+    },
+    {
+      "path": "chaos-visual-lab.css",
+      "sourceBlobSha": "062f49d7eb3f4734a32b51a6c9540c01ade9dab4",
+      "size": 9125
+    },
+    {
+      "path": "chaosphere-ascendant.css",
+      "sourceBlobSha": "4acd40d23c4f98349f872d319d4ccb568d9772b9",
+      "size": 17153
+    },
+    {
+      "path": "chaosphere-neon.css",
+      "sourceBlobSha": "3bb29bce111bf3dd94cb5d172e0f993f52be37d7",
+      "size": 5012
+    },
+    {
+      "path": "chaosphere-next.css",
+      "sourceBlobSha": "6c89372691f222e215c3fc9ad2ff4b444cb2d44e",
+      "size": 7009
+    },
+    {
+      "path": "chaosphere-palette.css",
+      "sourceBlobSha": "9f634e5e0c4a9dfcf32ad0fd3a5f25a264472c71",
+      "size": 4876
+    },
+    {
+      "path": "chaosphere-polish.css",
+      "sourceBlobSha": "e4fd8de86f034e03c066139160f07c86baded72a",
+      "size": 17135
+    },
+    {
+      "path": "chaosphere-realm.css",
+      "sourceBlobSha": "01d08fe6e38b15fda4bb07bf7402c8088f6f02e0",
+      "size": 535
+    },
+    {
+      "path": "chaosphere-themes.css",
+      "sourceBlobSha": "52bc86ae5cb5c5d4e30fc5fa807ccbf9c26be685",
+      "size": 5871
+    },
+    {
+      "path": "chat-bubbles.css",
+      "sourceBlobSha": "c17417fdffd460098f4668f7c3a460be0250fec6",
+      "size": 29357
+    },
+    {
+      "path": "cosmic-chart.css",
+      "sourceBlobSha": "cb21a9ee79eecb84ecda74c6a5f604c743338e2d",
+      "size": 11019
+    },
+    {
+      "path": "creator-art-studio.css",
+      "sourceBlobSha": "5c6b819599c6639727bc7f937692719be3296e08",
+      "size": 5965
+    },
+    {
+      "path": "creator-foundry.css",
+      "sourceBlobSha": "2c4affd368a75e1e1a6f33e3c7c08484315af313",
+      "size": 9009
+    },
+    {
+      "path": "creator-motion-preview.css",
+      "sourceBlobSha": "b3f84b43d79adce33fb022e699a80b26f3e0bd82",
+      "size": 1646
+    },
+    {
+      "path": "creator-production-lab.css",
+      "sourceBlobSha": "61c5570c1abd7798278d0d504af1887ae7e78d90",
+      "size": 3390
+    },
+    {
+      "path": "creator-theme-art-gallery.css",
+      "sourceBlobSha": "d41e574ccda32d12ba81b1eefad15e306f5dbef6",
+      "size": 10211
+    },
+    {
+      "path": "design-system.css",
+      "sourceBlobSha": "842b5632dd86d67af98181775305ad3cf1c56c7e",
+      "size": 2372
+    },
+    {
+      "path": "devil-tools-vector-gallery.css",
+      "sourceBlobSha": "6a4e09b063c9c4e5c0519e992fa036dff475c5ac",
+      "size": 1781
+    },
+    {
+      "path": "die-ary.css",
+      "sourceBlobSha": "8268920655f96b38f1e34237c44a857b77975d0a",
+      "size": 9483
+    },
+    {
+      "path": "directory.css",
+      "sourceBlobSha": "4e49a79d6ea5dbd8818e79e8eca24adde645a6f8",
+      "size": 6738
+    },
+    {
+      "path": "egyptian-eclipse-theme.css",
+      "sourceBlobSha": "e8431b6a40c8e12471acd8539aa07de2306b3250",
+      "size": 21315
+    },
+    {
+      "path": "egyptian-mythology-archive.css",
+      "sourceBlobSha": "aa63216b9c27e61db9f0ad1b4fa29e2d7846bb48",
+      "size": 1040
+    },
+    {
+      "path": "eye-of-chaos.css",
+      "sourceBlobSha": "440f45edde78d86600bdf4bdf75b4ae3ce50190e",
+      "size": 10086
+    },
+    {
+      "path": "eye-of-horus.css",
+      "sourceBlobSha": "281617d12f698486e4e8af84d5555d852013578e",
+      "size": 15804
+    },
+    {
+      "path": "force-realms.css",
+      "sourceBlobSha": "d921c53963a56db9ac1204512dc840a81c311a8a",
+      "size": 3479
+    },
+    {
+      "path": "forge2d-avatar.css",
+      "sourceBlobSha": "3a324bab5acca97f714810d6e3c22ae40db5252c",
+      "size": 1824
+    },
+    {
+      "path": "global-design-controls.css",
+      "sourceBlobSha": "83471ff2b64f5fadd276d84360356a1802a9f282",
+      "size": 4723
+    },
+    {
+      "path": "grimoire-archives.css",
+      "sourceBlobSha": "c9402773e390af5accba162e0c01eb19e7d501ca",
+      "size": 1949
+    },
+    {
+      "path": "home-start.css",
+      "sourceBlobSha": "7076c10d4d3f135e79ca50bbf85a348ceb8bdae6",
+      "size": 4244
+    },
+    {
+      "path": "homepage.css",
+      "sourceBlobSha": "6d75677434311610491777bee3c8f9a3bf2b623e",
+      "size": 29833
+    },
+    {
+      "path": "independent-study.css",
+      "sourceBlobSha": "2dfa97295e92601e97d8ae9b5ce2e389fcfb0a37",
+      "size": 1946
+    },
+    {
+      "path": "install.css",
+      "sourceBlobSha": "7c436ae90661e27197dc4fd85001a3e2689ce4d5",
+      "size": 6673
+    },
+    {
+      "path": "josh-memorial.css",
+      "sourceBlobSha": "a42cc35e7504d74c2b645874e46b639db56a00cc",
+      "size": 3981
+    },
+    {
+      "path": "kemet.css",
+      "sourceBlobSha": "d1ccbf93718dc386642168fe2957b9861e606993",
+      "size": 1444
+    },
+    {
+      "path": "knightfall-arcade-covers.css",
+      "sourceBlobSha": "34a0ed8efbbc4296d10b5f19519d0d8d3433498a",
+      "size": 975
+    },
+    {
+      "path": "knightfall-art-theme-template.css",
+      "sourceBlobSha": "3c72d44d0e6ab355b0ec21d81178ed70c3506943",
+      "size": 18437
+    },
+    {
+      "path": "knightfall-art-theme-variables.css",
+      "sourceBlobSha": "e7d3b26c7012c8cc7d2628ee43637838ea9ea4e8",
+      "size": 12480
+    },
+    {
+      "path": "knightfall-gothic-chrome.css",
+      "sourceBlobSha": "767e1d1e83d657733231b01910e303b2f81fe72d",
+      "size": 22078
+    },
+    {
+      "path": "knightfall-illustrated-realms.css",
+      "sourceBlobSha": "35edd04cc30fd1bd910eece1e1c42e1092dc539f",
+      "size": 18717
+    },
+    {
+      "path": "knightfall-requiem.css",
+      "sourceBlobSha": "878254ac745db98e039f0b32cbdbd2383ddc1fd0",
+      "size": 20029
+    },
+    {
+      "path": "knightfall-section-foundations.css",
+      "sourceBlobSha": "1bbadad963a7bceedce89eb923fdfaeb80d7ae0c",
+      "size": 9370
+    },
+    {
+      "path": "knightfall-unified-theme.css",
+      "sourceBlobSha": "78a8c033eafabbdc074668a9f87b05176f694823",
+      "size": 53617
+    },
+    {
+      "path": "library.css",
+      "sourceBlobSha": "c7944bfb7efd9514a34dd8ac4882db0094c77860",
+      "size": 6764
+    },
+    {
+      "path": "madhouse-directory.css",
+      "sourceBlobSha": "3bca71220253ad30a23259ce5c0bb90b5d38796f",
+      "size": 1873
+    },
+    {
+      "path": "mascot-cartoon.css",
+      "sourceBlobSha": "04b0c6b186d06750a69ef5ad0b67f8cf00cfb64f",
+      "size": 11044
+    },
+    {
+      "path": "mascot-pets.css",
+      "sourceBlobSha": "bc3ace5b48bab912f04c76c99e192e0e934c9ce8",
+      "size": 27195
+    },
+    {
+      "path": "mascot-provisions.css",
+      "sourceBlobSha": "b8997edef5285e854bc913b81938d5b63c272f37",
+      "size": 1633
+    },
+    {
+      "path": "mascot-room-furniture.css",
+      "sourceBlobSha": "d5bb4516f506c51428c8937afec8b4581f2e4244",
+      "size": 3026
+    },
+    {
+      "path": "mascot-room.css",
+      "sourceBlobSha": "67330c52011d841eb8c5f096f6a0103dce3572f2",
+      "size": 9462
+    },
+    {
+      "path": "mascot-sanctuary-refresh.css",
+      "sourceBlobSha": "c536a1b78279cf68117605cdfb855e17d23cf5c9",
+      "size": 8568
+    },
+    {
+      "path": "mascot-trials.css",
+      "sourceBlobSha": "d12cd51fe8fe9c2b80a099ae1096bcbe9515611e",
+      "size": 7776
+    },
+    {
+      "path": "mascot-visuals.css",
+      "sourceBlobSha": "7af18cb27bb53f1e63a50956037fe74c6e41c757",
+      "size": 11243
+    },
+    {
+      "path": "mascot-world-quickref.css",
+      "sourceBlobSha": "207e9674cb7d35c1b87d0502e300a980f817fcfb",
+      "size": 1547
+    },
+    {
+      "path": "member-home.css",
+      "sourceBlobSha": "b5a5ecd9d76002a9165711363c8b13d51054bf26",
+      "size": 11895
+    },
+    {
+      "path": "members.css",
+      "sourceBlobSha": "e4d85d413b5c82ad92d6d42e0484b0111e49f0f7",
+      "size": 12717
+    },
+    {
+      "path": "memo-pad.css",
+      "sourceBlobSha": "0338c9f1e6c4d405e6387e824c334322cd6c9f2d",
+      "size": 13998
+    },
+    {
+      "path": "messages.css",
+      "sourceBlobSha": "f5ad6d655e7bf8b1f179dedc5b60ad3d1a6fe6a0",
+      "size": 66950
+    },
+    {
+      "path": "miss-chaos-experience.css",
+      "sourceBlobSha": "6b4042cd423aaf3c20024ad850fa7d572b541077",
+      "size": 15154
+    },
+    {
+      "path": "miss-chaos-guide.css",
+      "sourceBlobSha": "f9bfdda1cfa401632d7be20e37edff48fd2ebbb7",
+      "size": 9616
+    },
+    {
+      "path": "miss-chaos-presence.css",
+      "sourceBlobSha": "359a830adc069418e4ec048357ebc1b3cd7e0452",
+      "size": 18294
+    },
+    {
+      "path": "miss-chaos-radar.css",
+      "sourceBlobSha": "1cea9d6a09eee827d9c04ae35adcd1209051159e",
+      "size": 2063
+    },
+    {
+      "path": "miss-chaos.css",
+      "sourceBlobSha": "7399fda07682c376bf31bbd130dabb283fba8a70",
+      "size": 26131
+    },
+    {
+      "path": "moderation.css",
+      "sourceBlobSha": "4ad7d658353f1d0eef4104e9080444e8c855668d",
+      "size": 2072
+    },
+    {
+      "path": "monster-mmo.css",
+      "sourceBlobSha": "2aac01f3f44972ae4c1cfe00a4dd0faff0a40aff",
+      "size": 61256
+    },
+    {
+      "path": "moon-strip.css",
+      "sourceBlobSha": "511a78806e4fe28a61cc8563e48261611bf7e388",
+      "size": 2131
+    },
+    {
+      "path": "moonology.css",
+      "sourceBlobSha": "4d3c2dddedf6d2753db14c8e850d10c33cbd138a",
+      "size": 8587
+    },
+    {
+      "path": "not-dead-yet-overhaul.css",
+      "sourceBlobSha": "331421784451c04cbf71f103f21a1b96f0866d52",
+      "size": 7420
+    },
+    {
+      "path": "notifications.css",
+      "sourceBlobSha": "ef71892433c4b05623c70d9e3239d7cd3702834a",
+      "size": 3632
+    },
+    {
+      "path": "personal-bots.css",
+      "sourceBlobSha": "3ef30ad3138849677b8412f9736c7603fbaf5bb3",
+      "size": 14066
+    },
+    {
+      "path": "profile-community-overhaul.css",
+      "sourceBlobSha": "cad95bdf6055f41cc494f298284aca92fba1e02a",
+      "size": 10008
+    },
+    {
+      "path": "profile-highlights.css",
+      "sourceBlobSha": "3d5ee2215801e4cc26e9d9097e06d2e34bb22688",
+      "size": 5131
+    },
+    {
+      "path": "profile-layout-repair.css",
+      "sourceBlobSha": "a45718ecbca61398747aa9d7b3877032b2cd6c6b",
+      "size": 1964
+    },
+    {
+      "path": "profile-links.css",
+      "sourceBlobSha": "b1431d415d2c0f6ddaf4b6a904dfd4c7d0ebdc85",
+      "size": 7877
+    },
+    {
+      "path": "profile-mascots.css",
+      "sourceBlobSha": "5378b3a1c725d3c0795c29c49360e46efca33472",
+      "size": 6064
+    },
+    {
+      "path": "profile-studio-next.css",
+      "sourceBlobSha": "56eec10ed40cf95cf7d76065422d76a5067eaadc",
+      "size": 18856
+    },
+    {
+      "path": "profile-theme-library.css",
+      "sourceBlobSha": "9131e280302c0908ae5de6df8ea68174f19a71b8",
+      "size": 14659
+    },
+    {
+      "path": "profile-wall.css",
+      "sourceBlobSha": "77a151691d7c2aba2fecb4514e1ca423a4f6a6b8",
+      "size": 10693
+    },
+    {
+      "path": "profile.css",
+      "sourceBlobSha": "64a00d807a36f8f8d31cdc3557b57c98fa03b94e",
+      "size": 57489
+    },
+    {
+      "path": "push-settings.css",
+      "sourceBlobSha": "5d2b47a42fad1ae0573301b43784fe8f5070334f",
+      "size": 2913
+    },
+    {
+      "path": "realm-hubs.css",
+      "sourceBlobSha": "7d98fb48f9049cc72326532be1a0b8a13d125897",
+      "size": 9777
+    },
+    {
+      "path": "realm-polish.css",
+      "sourceBlobSha": "69b82f3494a98e15d72b8e05b3a126b975205f6a",
+      "size": 9247
+    },
+    {
+      "path": "realm-theme-engine.css",
+      "sourceBlobSha": "d1d36fdd77fb49c6b80d758ac2040646478d881b",
+      "size": 30773
+    },
+    {
+      "path": "ruinwire.css",
+      "sourceBlobSha": "126b2bc8cc20371c86101eaedbb2e941c16b57e9",
+      "size": 4788
+    },
+    {
+      "path": "samantha-chaos.css",
+      "sourceBlobSha": "c8e518e87595a5cf1db9dc482f9df5e241f7f9e8",
+      "size": 2930
+    },
+    {
+      "path": "sanctuary-realm.css",
+      "sourceBlobSha": "20628a9222ac9ff7ae4159ba6cfecf7011ce0170",
+      "size": 1300
+    },
+    {
+      "path": "section-directory.css",
+      "sourceBlobSha": "0246c236550bf4dff13e1313a17b4b29d9f62bbe",
+      "size": 871
+    },
+    {
+      "path": "shadow-work.css",
+      "sourceBlobSha": "dd91c8ef89b5a6e2bd7ec60f7527ced0cc60571e",
+      "size": 1083
+    },
+    {
+      "path": "shop-upgrade.css",
+      "sourceBlobSha": "d9ce187fb5166759c7553c2174dc8cda5373ec37",
+      "size": 7257
+    },
+    {
+      "path": "social-hub.css",
+      "sourceBlobSha": "8ed221c19ce7eac8e2c9ae1805c5ba49bd6997bb",
+      "size": 8337
+    },
+    {
+      "path": "theme-crew-dashboard.css",
+      "sourceBlobSha": "e49c62bed0b44ca40aed8f1a8e90db1d8eba1c4e",
+      "size": 8041
+    },
+    {
+      "path": "theme-crew.css",
+      "sourceBlobSha": "fa459541e9b4b749a122a08ad63beb38089d446b",
+      "size": 8714
+    },
+    {
+      "path": "theme.css",
+      "sourceBlobSha": "8e6329ebf50e9fbbf4d65c87ea4f096c1fc36ba8",
+      "size": 18383
+    },
+    {
+      "path": "vault.css",
+      "sourceBlobSha": "e1ac96a268a4bd14258c54e56d186bd582f16d28",
+      "size": 12661
+    },
+    {
+      "path": "veil.css",
+      "sourceBlobSha": "0577ea9ae497fe1e9c0a8cbaf0a266882ca1a4be",
+      "size": 1458
+    },
+    {
+      "path": "visual-refresh.css",
+      "sourceBlobSha": "c870dfd74b9bc83a30ed16d0dced3a8ae5b95183",
+      "size": 3452
+    }
+  ],
+  "note": "Exact source snapshot for migration. Do not use this folder as the long-term authoring surface; refactor into engine-owned tokens, themes, layouts and realm packages. Embedded vendor-game CSS and inline/runtime styling require separate inventory and ownership decisions."
+}

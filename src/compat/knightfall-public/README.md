@@ -1,0 +1,3 @@
+# Knightfall compatibility source
+
+This directory contains the verbatim import of all 121 top-level CSS files from Knightfall `public/` at commit `8d0bd2735b09406edb13c0c5a246ec660055284b`. It is a preservation and migration staging area, not the final theme authoring model. The next phase classifies each stylesheet by route/realm, merges shared tokens and reusable components, and generates versioned route packs. Inline `<style>` blocks, `style` attributes, runtime style mutations, and embedded vendor-game styles are tracked separately and are not represented as completed migrations by this snapshot.
