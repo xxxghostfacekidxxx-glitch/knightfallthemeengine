@@ -5,8 +5,8 @@
 /* GOD command interface, styled independently of current live recipe. */
 body.theme-crew-page{background:#0b0d0c;color:#f4e5d0}
 .theme-crew-shell{max-width:1320px;margin:0 auto;padding:clamp(1rem,3vw,2.75rem)}
-.theme-crew-header{position:relative;isolation:isolate;overflow:hidden;min-height:260px;padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #c6984d;border-radius:24px;background:linear-gradient(95deg,#090b0cf8,#15120ec9 54%,#29171080),url('/assets/knightfall/black-sun-hero-illustration.webp') center/cover no-repeat;box-shadow:0 26px 70px #000b,0 0 42px #a35b2930}
-.theme-crew-header::after{content:"";pointer-events:none;position:absolute;inset:auto 7% 0;height:36px;background:url('/assets/knightfall/royal-cartouche.svg') center/contain no-repeat;opacity:.65}
+.theme-crew-header{position:relative;isolation:isolate;overflow:hidden;min-height:260px;padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #c6984d;border-radius:24px;background:linear-gradient(95deg,#090b0cf8,#15120ec9 54%,#29171080),url('https://ash-fall.com/assets/knightfall/black-sun-hero-illustration.webp') center/cover no-repeat;box-shadow:0 26px 70px #000b,0 0 42px #a35b2930}
+.theme-crew-header::after{content:"";pointer-events:none;position:absolute;inset:auto 7% 0;height:36px;background:url('https://ash-fall.com/assets/knightfall/royal-cartouche.svg') center/contain no-repeat;opacity:.65}
 .theme-crew-header>div{position:relative;z-index:1}
 .theme-crew-header .eyebrow{color:#e9bd78;font-size:.76rem;letter-spacing:.2em;font-weight:900}
 .theme-crew-header h1{font:700 clamp(2.5rem,6vw,5rem)/1 Georgia,serif;letter-spacing:-.05em;margin:.45rem 0;color:#f4dfd0}
