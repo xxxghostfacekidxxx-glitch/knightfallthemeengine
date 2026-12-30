@@ -5,7 +5,7 @@
   "sourceRef": "main",
   "sourceCommit": "8d0bd2735b09406edb13c0c5a246ec660055284b",
   "sourceDirectory": "public/",
-  "importedAt": "2026-12-29",
+  "importedAt": "2026-12-30",
   "stylesheetCount": 122,
   "totalBytes": 1341945,
   "destination": "src/compat/knightfall-public/",
@@ -587,7 +587,7 @@
     },
     {
       "path": "textract.css",
-      "sourceBlobSha": "pending-sync-from-knightfall-main",
+      "sourceBlobSha": "1110416ced28f8af046723498d3aa6857f0ecbc0",
       "size": 4786
     },
     {
