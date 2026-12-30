@@ -1,5 +1,5 @@
 /* Chaosphere user-selectable themes: scoped palette overrides. */
-@import url("/chaosphere-palette.css?v=20261203-realm-inherit1");
+@import url("./chaosphere-palette.css?v=20261203-realm-inherit1");
 .messages-shell[data-cs-theme] .message.mine{background:linear-gradient(125deg,var(--cs-own-a),var(--cs-own-b))!important;border-color:var(--cs-glow)!important}
 .messages-shell[data-cs-theme] .message:not(.mine){background:linear-gradient(145deg,var(--cs-recv-a),var(--cs-recv-b))!important}
 .messages-shell[data-cs-theme] .messages-list{background:radial-gradient(ellipse at 80% 110%,color-mix(in srgb,var(--cs-glow) 12%,transparent),transparent 60%),linear-gradient(#0c0d1988,#0c0d19b3),var(--cs-list-art,none) center/cover no-repeat,var(--cs-back)!important}
