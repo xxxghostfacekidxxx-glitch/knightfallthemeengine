@@ -14,7 +14,7 @@ html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-t
  --kf-oxblood:#33e4d9;--kf-antique-gold:#e7b65c;
  --kf-chrome-line:#c7a3608c;--kf-line:var(--kf-chrome-line);--kf-accent-soft:#33e4d91f;
  --kf-egypt-gold:#e7b65c;--kf-egypt-ivory:#fff0d3;--kf-egypt-turquoise:#43d8d2;
- --kf-egypt-metal:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/header.svg');
+ --kf-egypt-metal:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/header.svg');
  background-color:#080e14;color:#f3e7d6;
  background-image:linear-gradient(180deg,#061015e8,#101920d4 52%,#080e14),var(--kf-egypt-backdrop);
  background-position:center top,center top;
@@ -29,13 +29,13 @@ html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-t
 }
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)>.kf-header::before{
  content:"";position:absolute;inset:0;height:auto;z-index:0;pointer-events:none;
- background:linear-gradient(90deg,#081219cf,#09152159 48%,#081219cc),url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/header.svg') center/100% 100% no-repeat;
+ background:linear-gradient(90deg,#081219cf,#09152159 48%,#081219cc),url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/header.svg') center/100% 100% no-repeat;
  opacity:.9;
 }
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)>.kf-header>:is(.kf-brand,.kf-install-pill,.kf-nav-toggle,.kf-admin-quick-link,.kf-lunar-strip){position:relative;z-index:1}
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)>.kf-header::after{
  content:"";position:absolute;left:18%;right:18%;bottom:-14px;height:25px;
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/divider.svg') center/100% 100% no-repeat;
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/divider.svg') center/100% 100% no-repeat;
  pointer-events:none;opacity:.75;
 }
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) .kf-brand{
@@ -60,7 +60,7 @@ html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-t
 }
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) :is(.kf-start-card,.kf-atlas-card,.foundry-card,.kf-hub-card,.theme-crew-panel,.moon-panel)::before{
  content:"";position:absolute;inset:0;z-index:0;
- pointer-events:none;background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/panel.svg') center/100% 100% no-repeat;
+ pointer-events:none;background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/panel.svg') center/100% 100% no-repeat;
  opacity:.43;border-radius:inherit;
 }
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) :is(.kf-start-card,.kf-atlas-card,.foundry-card,.kf-hub-card,.theme-crew-panel,.moon-panel)>*{position:relative;z-index:1}
@@ -69,7 +69,7 @@ html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-t
 }
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) :is(.home-sign-in,.kf-hub-action,.button-primary,.primary-button,.foundry-link-main){
  border:1px solid #e4b369;color:#fff1d4;
- background:linear-gradient(130deg,#162932ab,#0e1d2acc),url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/button.svg') center/100% 100% no-repeat;
+ background:linear-gradient(130deg,#162932ab,#0e1d2acc),url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/button.svg') center/100% 100% no-repeat;
  box-shadow:0 7px 22px #0008,0 0 17px #39dacf27;
  text-shadow:0 1px 5px #000;
 }
@@ -93,7 +93,7 @@ html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme)
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-feature::after{
  content:"";position:absolute;inset:0;pointer-events:none;
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/frame.svg') center/100% 100% no-repeat;opacity:.84;
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/frame.svg') center/100% 100% no-repeat;opacity:.84;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .home-intro>h1,
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .home-intro>p,
@@ -110,17 +110,17 @@ html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme)
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion::before{
  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/frame.svg') center/100% 100% no-repeat;opacity:.65;border-radius:inherit;
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/frame.svg') center/100% 100% no-repeat;opacity:.65;border-radius:inherit;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion::after{
  content:"";position:absolute;inset:0 auto 0 0;width:55px;z-index:0;pointer-events:none;
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/side-rail.svg') center/100% 100% no-repeat;opacity:.64;
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/side-rail.svg') center/100% 100% no-repeat;opacity:.64;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion>*{position:relative;z-index:1}
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion-head{
  display:flex;align-items:center;gap:clamp(.8rem,2vw,1.7rem);
  margin:0 0 clamp(1rem,2vw,1.5rem);padding:0 0 1.5rem;
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/divider.svg') center bottom/100% 25px no-repeat;
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/divider.svg') center bottom/100% 25px no-repeat;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion-head img{
  width:clamp(74px,10vw,130px);height:auto;flex:0 0 auto;filter:drop-shadow(0 0 22px #16bfbba6);
@@ -140,7 +140,7 @@ html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme)
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-art-card::before{
  content:"";position:absolute;inset:0;pointer-events:none;
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/corner.svg') left top/72px 72px no-repeat;opacity:.96;z-index:2;
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/corner.svg') left top/72px 72px no-repeat;opacity:.96;z-index:2;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-art-card img{
  display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid #cfad7199;border-radius:7px;
@@ -153,13 +153,13 @@ html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme)
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion-actions{
  display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/divider.svg') center top/100% 25px no-repeat;
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/divider.svg') center top/100% 25px no-repeat;
  padding:2rem 0 0;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion-actions a{
  display:inline-flex;align-items:center;justify-content:center;min-height:46px;
  padding:.7rem 1.3rem;color:#fff0d3;text-decoration:none;font-weight:800;
- background:#10242bb9 url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/button.svg') center/100% 100% no-repeat;
+ background:#10242bb9 url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/button.svg') center/100% 100% no-repeat;
  border:1px solid #e5c280;border-radius:9px;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion-actions a:focus-visible{outline:3px solid var(--kf-egypt-turquoise);outline-offset:3px}
@@ -183,14 +183,14 @@ html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme)
 
 /* Published Egyptian collection: original gateway, concept painting and emblem. */
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion{
- background-image:linear-gradient(135deg,#06131ce8,#10282be8),url('/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-temple-gateway.ui-768.webp');
+ background-image:linear-gradient(135deg,#06131ce8,#10282be8),url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-temple-gateway.ui-768.webp');
  background-position:center,center;background-size:cover;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-pavilion-head{
- background-image:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/emblem.svg');background-repeat:no-repeat;background-position:right center;background-size:72px 72px;padding-right:80px;
+ background-image:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/emblem.svg');background-repeat:no-repeat;background-position:right center;background-size:72px 72px;padding-right:80px;
 }
 html body.home-page[data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade)[data-kf-realm] .kf-egyptian-feature{
- background-image:linear-gradient(90deg,#06131cdd,#06131c88),url('/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-theme-preview.ui-768.webp');background-position:center;background-size:cover;
+ background-image:linear-gradient(90deg,#06131cdd,#06131c88),url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-theme-preview.ui-768.webp');background-position:center;background-size:cover;
 }
 
 /* Egyptian palette owns paint, the canonical navigation owns layout. */
@@ -207,7 +207,7 @@ html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-t
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) >.kf-header .kf-notify-badge{background:var(--kf-egypt-gold);color:#080e14}
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) >.kf-header .kf-leadership-ticker{background:#09141a;border-color:var(--kf-chrome-line)}
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) [data-kf-art-hero]{
- background:url('/assets/knightfall/theme-collections/egyptian-eclipse/svg/frame.svg') center/100% 100% no-repeat,
+ background:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/svg/frame.svg') center/100% 100% no-repeat,
  linear-gradient(100deg,#080e14,#09141acc,transparent),var(--kf-egypt-hero) center/cover no-repeat;
  border:1px solid var(--kf-egypt-gold);box-shadow:0 20px 55px #0009
 }
