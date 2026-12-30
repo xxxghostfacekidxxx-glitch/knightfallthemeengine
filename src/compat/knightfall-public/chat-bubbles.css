@@ -1,4 +1,4 @@
-@import url("/chaosphere-palette.css?v=20261203-realm-inherit1");
+@import url("./chaosphere-palette.css?v=20261203-realm-inherit1");
 /* Knightfall site-wide chat heads. One API, compact presentation. */
 #kf-chat-heads{position:fixed!important;right:max(14px,env(safe-area-inset-right))!important;bottom:calc(92px + env(safe-area-inset-bottom))!important;z-index:2147481800!important;display:flex!important;flex-direction:column!important;align-items:flex-end!important;gap:10px!important;max-width:calc(100vw - 20px);font:500 14px/1.4 system-ui,-apple-system,sans-serif;color:#ece1d3;pointer-events:none}
 #kf-chat-heads[hidden]{display:none!important}
