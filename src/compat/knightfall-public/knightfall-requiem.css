@@ -24,7 +24,7 @@ html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):n
  radial-gradient(ellipse at 55% -12%,#b65a2a4a,transparent 60%),
  radial-gradient(ellipse at 5% 75%,#216d5d32,transparent 48%),
  linear-gradient(180deg,#090b0ca6 0%,#10100eb5 55%,#090909db 100%),
- url('/assets/knightfall/royal-cartouche.svg')!important;
+ url('https://ash-fall.com/assets/knightfall/royal-cartouche.svg')!important;
  background-position:center top,left bottom,center,center top!important;
  background-size:auto,auto,cover,100% 110px!important;
  background-repeat:no-repeat!important;
@@ -42,7 +42,7 @@ html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):n
 /* One original Eye of Chaos crest, replacing the inherited pink skull stamp.
    Never skin custom profiles or game rendering. */
 html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:has(#profile[data-theme])):not(.profile-custom-theme):not(.kf-gameplay-page)>.kf-header .kf-brand::before{
- background:url('/assets/knightfall/eye-of-chaos-crest.svg') center/contain no-repeat!important;
+ background:url('https://ash-fall.com/assets/knightfall/eye-of-chaos-crest.svg') center/contain no-repeat!important;
  filter:drop-shadow(0 0 10px #c38a4360)!important;
 }
 html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:has(#profile[data-theme])):not(.profile-custom-theme):not(.kf-gameplay-page)>.kf-header .kf-install-pill{
@@ -53,7 +53,7 @@ html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):n
 /* Architectural chrome: carved stone, metallic underline and illuminated crest. */
 html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:has(#profile[data-theme])):not(.profile-custom-theme):not(.kf-gameplay-page)>.kf-header{
  min-height:76px;
- background-image:linear-gradient(90deg,#110f0dd9,#241916bd 50%,#0b100ddf),url('/assets/knightfall/royal-cartouche.svg')!important;
+ background-image:linear-gradient(90deg,#110f0dd9,#241916bd 50%,#0b100ddf),url('https://ash-fall.com/assets/knightfall/royal-cartouche.svg')!important;
  background-position:center,center!important;
  background-size:cover,100% 100%!important;
  border-bottom:1px solid #d8a77a80!important;
@@ -101,7 +101,7 @@ html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:h
  border-radius:clamp(18px,3vw,32px)!important;
  background-color:#090a0b!important;
  background-image:linear-gradient(180deg,#0a0c0ce9 0%,#10110ce9 38%,#080a09fc 77%),
- url('/assets/knightfall/black-sun-temple.svg')!important;
+ url('https://ash-fall.com/assets/knightfall/black-sun-temple.svg')!important;
  background-size:cover,cover!important;
  background-position:center,center 38%!important;
  background-repeat:no-repeat!important;
@@ -115,7 +115,7 @@ html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:h
 html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro::after{
  content:"";display:block;position:absolute;z-index:1;pointer-events:none;
  inset:auto 8% 3px;width:84%;height:25px;
- background:url('/assets/knightfall/royal-cartouche.svg') center/100% 100% no-repeat;
+ background:url('https://ash-fall.com/assets/knightfall/royal-cartouche.svg') center/100% 100% no-repeat;
  opacity:.74;filter:drop-shadow(0 0 15px #ab743977);
 }
 
@@ -173,14 +173,14 @@ html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:h
  padding:clamp(1.1rem,3vw,2.5rem)!important;
  border:1px solid #d2a47f91!important;
  border-radius:22px!important;
- background:linear-gradient(135deg,#241a12f0,#121510ed 52%,#281a14ef),url('/assets/knightfall/royal-cartouche.svg') center top/100% 95px no-repeat!important;
+ background:linear-gradient(135deg,#241a12f0,#121510ed 52%,#281a14ef),url('https://ash-fall.com/assets/knightfall/royal-cartouche.svg') center top/100% 95px no-repeat!important;
  box-shadow:inset 0 1px #ead3b04d,inset 0 0 0 4px #120e19,0 20px 54px #0009,0 0 45px #b66f3230!important;
  margin-block:1.6rem 2.5rem!important;
 }
 html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:has(#profile[data-theme])) .kf-start-here::after{
  content:"";position:absolute;z-index:-1;pointer-events:none;
  right:-9%;top:-110px;width:min(55%,450px);aspect-ratio:1;
- background:url('/assets/knightfall/royal-cartouche.svg') center/contain no-repeat;
+ background:url('https://ash-fall.com/assets/knightfall/royal-cartouche.svg') center/contain no-repeat;
  opacity:.2;mix-blend-mode:screen;
 }
 html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:has(#profile[data-theme])) :is(.kf-start-heading h2,.kf-atlas-heading h2,.activity-heading h2,.section-heading h2){
@@ -196,7 +196,7 @@ html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:h
 html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:has(#profile[data-theme])) :is(.kf-start-card,.kf-atlas-card,.activity-card,.directory-group){
  border:1px solid #ce9c7d84!important;
  border-radius:17px!important;
- background-image:linear-gradient(105deg,#291b16f0 0%,#151816df 53%,#1521184d 100%),var(--kf-start-art,url('/assets/knightfall/black-sun-temple.svg'))!important;
+ background-image:linear-gradient(105deg,#291b16f0 0%,#151816df 53%,#1521184d 100%),var(--kf-start-art,url('https://ash-fall.com/assets/knightfall/black-sun-temple.svg'))!important;
  background-position:center,60% center!important;background-size:cover,cover!important;
  box-shadow:inset 0 1px #f5d3b52f,0 12px 26px #0008,0 0 24px #b95d3519!important;
  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
@@ -242,7 +242,7 @@ html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:h
 html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade) [data-kf-art-hero]{
  border:1px solid #d6a778b5!important;
  border-radius:20px!important;
- background-image:url('/assets/knightfall/gothic-chrome-frame.svg'),linear-gradient(90deg,#0c0f0de8 0%,#17120eca 43%,#17271b33 100%),url('/assets/knightfall/royal-cartouche.svg'),var(--kf-art-image)!important;
+ background-image:url('https://ash-fall.com/assets/knightfall/gothic-chrome-frame.svg'),linear-gradient(90deg,#0c0f0de8 0%,#17120eca 43%,#17271b33 100%),url('https://ash-fall.com/assets/knightfall/royal-cartouche.svg'),var(--kf-art-image)!important;
  background-size:100% 100%,cover,clamp(170px,25vw,340px) 80px,cover!important;
  background-position:center,center,right 3% bottom 12%,center!important;
  background-repeat:no-repeat!important;
@@ -294,7 +294,7 @@ html body[data-kf-realm]:is([data-kf-theme="cathedral"],:not([data-kf-theme])):n
  html body.home-page:is([data-kf-theme="cathedral"],:not([data-kf-theme])):not(:has(#profile[data-theme])):not(.profile-custom-theme) .home-intro{
   background-image:
    linear-gradient(180deg,#090b0ae9 0%,#110d0ce9 44%,#090b0afa 100%),
-   url('/assets/knightfall/black-sun-mobile.svg')!important;
+   url('https://ash-fall.com/assets/knightfall/black-sun-mobile.svg')!important;
   background-size:cover,cover!important;
   background-position:center,center top!important;
  }
