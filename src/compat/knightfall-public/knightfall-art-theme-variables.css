@@ -3,8 +3,8 @@
  * Put new presentation rules in knightfall-art-theme-template.css, not here. */
 
 html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(.kf-gameplay-page){
- --kf-egypt-hero:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-hero.ui-768.webp');
- --kf-egypt-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-throne-hall.ui-768.webp');
+ --kf-egypt-hero:url('/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-hero.ui-768.webp');
+ --kf-egypt-backdrop:url('/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-throne-hall.ui-768.webp');
 }
 
 /* Dark Lord Ascendant: preserved original art and complete scalable ornament kit. */
@@ -26,16 +26,16 @@ html body[data-kf-realm][data-kf-theme="dark_lord_ascendant"]:not(.profile-custo
  --kf-kit-ink:#090811;
  --kf-kit-surface:#211925;
  --kf-kit-depth:#100c16;
- --kf-kit-scene:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-throne-room.ui-768.webp');
- --kf-kit-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-command-chamber.ui-768.webp');
- --kf-kit-header:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/header.svg');
- --kf-kit-frame:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/frame.svg');
- --kf-kit-divider:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/divider.svg');
- --kf-kit-corner:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/corner.svg');
- --kf-kit-emblem:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/emblem.svg');
- --kf-kit-panel:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/panel.svg');
- --kf-kit-button:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/button.svg');
- --kf-kit-side-rail:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/svg/side-rail.svg');
+ --kf-kit-scene:url('/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-throne-room.ui-768.webp');
+ --kf-kit-backdrop:url('/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-command-chamber.ui-768.webp');
+ --kf-kit-header:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/header.svg');
+ --kf-kit-frame:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/frame.svg');
+ --kf-kit-divider:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/divider.svg');
+ --kf-kit-corner:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/corner.svg');
+ --kf-kit-emblem:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/emblem.svg');
+ --kf-kit-panel:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/panel.svg');
+ --kf-kit-button:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/button.svg');
+ --kf-kit-side-rail:url('/assets/knightfall/theme-collections/dark-lord-ascendant/svg/side-rail.svg');
 }
 
 /* Korriban · Red Necropolis: preserved original art and complete scalable ornament kit. */
@@ -57,16 +57,16 @@ html body[data-kf-realm][data-kf-theme="korriban_necropolis"]:not(.profile-custo
  --kf-kit-ink:#170d11;
  --kf-kit-surface:#392124;
  --kf-kit-depth:#1b1118;
- --kf-kit-scene:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-768.webp');
- --kf-kit-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-768.webp');
- --kf-kit-header:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/header.svg');
- --kf-kit-frame:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/frame.svg');
- --kf-kit-divider:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/divider.svg');
- --kf-kit-corner:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/corner.svg');
- --kf-kit-emblem:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/emblem.svg');
- --kf-kit-panel:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/panel.svg');
- --kf-kit-button:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/button.svg');
- --kf-kit-side-rail:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/svg/side-rail.svg');
+ --kf-kit-scene:url('/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-768.webp');
+ --kf-kit-backdrop:url('/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-768.webp');
+ --kf-kit-header:url('/assets/knightfall/theme-collections/korriban/svg/header.svg');
+ --kf-kit-frame:url('/assets/knightfall/theme-collections/korriban/svg/frame.svg');
+ --kf-kit-divider:url('/assets/knightfall/theme-collections/korriban/svg/divider.svg');
+ --kf-kit-corner:url('/assets/knightfall/theme-collections/korriban/svg/corner.svg');
+ --kf-kit-emblem:url('/assets/knightfall/theme-collections/korriban/svg/emblem.svg');
+ --kf-kit-panel:url('/assets/knightfall/theme-collections/korriban/svg/panel.svg');
+ --kf-kit-button:url('/assets/knightfall/theme-collections/korriban/svg/button.svg');
+ --kf-kit-side-rail:url('/assets/knightfall/theme-collections/korriban/svg/side-rail.svg');
 }
 
 /* Mustafar · Obsidian Forge: preserved original art and complete scalable ornament kit. */
@@ -88,23 +88,23 @@ html body[data-kf-realm][data-kf-theme="mustafar_forge"]:not(.profile-custom-the
  --kf-kit-ink:#100b0b;
  --kf-kit-surface:#352017;
  --kf-kit-depth:#1a100f;
- --kf-kit-scene:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-768.webp');
- --kf-kit-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-768.webp');
- --kf-kit-header:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/header.svg');
- --kf-kit-frame:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/frame.svg');
- --kf-kit-divider:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/divider.svg');
- --kf-kit-corner:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/corner.svg');
- --kf-kit-emblem:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/emblem.svg');
- --kf-kit-panel:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/panel.svg');
- --kf-kit-button:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/button.svg');
- --kf-kit-side-rail:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/svg/side-rail.svg');
+ --kf-kit-scene:url('/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-768.webp');
+ --kf-kit-backdrop:url('/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-768.webp');
+ --kf-kit-header:url('/assets/knightfall/theme-collections/mustafar/svg/header.svg');
+ --kf-kit-frame:url('/assets/knightfall/theme-collections/mustafar/svg/frame.svg');
+ --kf-kit-divider:url('/assets/knightfall/theme-collections/mustafar/svg/divider.svg');
+ --kf-kit-corner:url('/assets/knightfall/theme-collections/mustafar/svg/corner.svg');
+ --kf-kit-emblem:url('/assets/knightfall/theme-collections/mustafar/svg/emblem.svg');
+ --kf-kit-panel:url('/assets/knightfall/theme-collections/mustafar/svg/panel.svg');
+ --kf-kit-button:url('/assets/knightfall/theme-collections/mustafar/svg/button.svg');
+ --kf-kit-side-rail:url('/assets/knightfall/theme-collections/mustafar/svg/side-rail.svg');
 }
 
 @media(min-width:781px){
- html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-egypt-hero:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-hero.ui-1280.webp');--kf-egypt-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-throne-hall.ui-1280.webp');}
- html body[data-kf-realm][data-kf-theme="dark_lord_ascendant"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-kit-scene:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-throne-room.ui-1280.webp');--kf-kit-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-command-chamber.ui-1280.webp');}
- html body[data-kf-realm][data-kf-theme="korriban_necropolis"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-kit-scene:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-1280.webp');--kf-kit-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-1280.webp');}
- html body[data-kf-realm][data-kf-theme="mustafar_forge"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-kit-scene:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-1280.webp');--kf-kit-backdrop:url('https://ash-fall.com/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-1280.webp');}
+ html body[data-kf-realm][data-kf-theme="egyptian_eclipse"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-egypt-hero:url('/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-hero.ui-1280.webp');--kf-egypt-backdrop:url('/assets/knightfall/theme-collections/egyptian-eclipse/egyptian-eclipse-throne-hall.ui-1280.webp');}
+ html body[data-kf-realm][data-kf-theme="dark_lord_ascendant"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-kit-scene:url('/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-throne-room.ui-1280.webp');--kf-kit-backdrop:url('/assets/knightfall/theme-collections/dark-lord-ascendant/dark-lord-ascendant-command-chamber.ui-1280.webp');}
+ html body[data-kf-realm][data-kf-theme="korriban_necropolis"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-kit-scene:url('/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-1280.webp');--kf-kit-backdrop:url('/assets/knightfall/theme-collections/korriban/korriban-red-necropolis.ui-1280.webp');}
+ html body[data-kf-realm][data-kf-theme="mustafar_forge"]:not(.profile-custom-theme):not(.kf-gameplay-page){--kf-kit-scene:url('/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-1280.webp');--kf-kit-backdrop:url('/assets/knightfall/theme-collections/mustafar/mustafar-obsidian-lava-citadel.ui-1280.webp');}
 }
 
 /* Jedi Sanctuary: recovered artwork, integrated as a swappable development theme. */
@@ -116,15 +116,15 @@ html body[data-kf-theme="jedi_sanctuary"]:not(.profile-custom-theme):not(.kf-gam
  --kf-kit-ink:#090b13;
  --kf-kit-depth:#10121e;
  --kf-kit-surface:#142b40;
- --kf-kit-scene:url("https://ash-fall.com/assets/knightfall/theme-collections/jedi-sanctuary/environment-preview.ui.webp");
- --kf-kit-backdrop:url("https://ash-fall.com/assets/knightfall/theme-collections/jedi-sanctuary/environment-preview.ui.webp");
- --kf-kit-header:url("https://ash-fall.com/assets/knightfall/theme-collections/jedi-sanctuary/header-ornament.svg");
- --kf-kit-panel:url("https://ash-fall.com/assets/knightfall/theme-collections/jedi-sanctuary/modular-card-border.svg");
- --kf-kit-frame:url("https://ash-fall.com/assets/knightfall/theme-collections/jedi-sanctuary/modular-panel-frame.svg");
+ --kf-kit-scene:url("/assets/knightfall/theme-collections/jedi-sanctuary/environment-preview.ui.webp");
+ --kf-kit-backdrop:url("/assets/knightfall/theme-collections/jedi-sanctuary/environment-preview.ui.webp");
+ --kf-kit-header:url("/assets/knightfall/theme-collections/jedi-sanctuary/header-ornament.svg");
+ --kf-kit-panel:url("/assets/knightfall/theme-collections/jedi-sanctuary/modular-card-border.svg");
+ --kf-kit-frame:url("/assets/knightfall/theme-collections/jedi-sanctuary/modular-panel-frame.svg");
  --kf-kit-button:var(--kf-kit-panel);
- --kf-kit-divider:url("https://ash-fall.com/assets/knightfall/theme-collections/jedi-sanctuary/header.svg");
+ --kf-kit-divider:url("/assets/knightfall/theme-collections/jedi-sanctuary/header.svg");
  --kf-kit-emblem:none;
- --kf-kit-corner:url("https://ash-fall.com/assets/knightfall/theme-collections/jedi-sanctuary/modular-corner.svg");
+ --kf-kit-corner:url("/assets/knightfall/theme-collections/jedi-sanctuary/modular-corner.svg");
  --kf-kit-side-rail:none;
 }
 
@@ -137,15 +137,15 @@ html body[data-kf-theme="neon_dystopia"]:not(.profile-custom-theme):not(.kf-game
  --kf-kit-ink:#090b13;
  --kf-kit-depth:#10121e;
  --kf-kit-surface:#24212e;
- --kf-kit-scene:url("https://ash-fall.com/assets/knightfall/theme-collections/neon-dystopia/environment-preview.ui.webp");
- --kf-kit-backdrop:url("https://ash-fall.com/assets/knightfall/theme-collections/neon-dystopia/environment-preview.ui.webp");
- --kf-kit-header:url("https://ash-fall.com/assets/knightfall/theme-collections/neon-dystopia/header-ornament.svg");
- --kf-kit-panel:url("https://ash-fall.com/assets/knightfall/theme-collections/neon-dystopia/modular-card-border.svg");
- --kf-kit-frame:url("https://ash-fall.com/assets/knightfall/theme-collections/neon-dystopia/modular-panel-frame.svg");
+ --kf-kit-scene:url("/assets/knightfall/theme-collections/neon-dystopia/environment-preview.ui.webp");
+ --kf-kit-backdrop:url("/assets/knightfall/theme-collections/neon-dystopia/environment-preview.ui.webp");
+ --kf-kit-header:url("/assets/knightfall/theme-collections/neon-dystopia/header-ornament.svg");
+ --kf-kit-panel:url("/assets/knightfall/theme-collections/neon-dystopia/modular-card-border.svg");
+ --kf-kit-frame:url("/assets/knightfall/theme-collections/neon-dystopia/modular-panel-frame.svg");
  --kf-kit-button:var(--kf-kit-panel);
- --kf-kit-divider:url("https://ash-fall.com/assets/knightfall/theme-collections/neon-dystopia/header.svg");
+ --kf-kit-divider:url("/assets/knightfall/theme-collections/neon-dystopia/header.svg");
  --kf-kit-emblem:none;
- --kf-kit-corner:url("https://ash-fall.com/assets/knightfall/theme-collections/neon-dystopia/modular-corner.svg");
+ --kf-kit-corner:url("/assets/knightfall/theme-collections/neon-dystopia/modular-corner.svg");
  --kf-kit-side-rail:none;
 }
 
@@ -158,15 +158,15 @@ html body[data-kf-theme="the_asylum"]:not(.profile-custom-theme):not(.kf-gamepla
  --kf-kit-ink:#090b13;
  --kf-kit-depth:#10121e;
  --kf-kit-surface:#302027;
- --kf-kit-scene:url("https://ash-fall.com/assets/knightfall/theme-collections/the-asylum/environment-preview.ui.webp");
- --kf-kit-backdrop:url("https://ash-fall.com/assets/knightfall/theme-collections/the-asylum/environment-preview.ui.webp");
- --kf-kit-header:url("https://ash-fall.com/assets/knightfall/theme-collections/the-asylum/header-ornament.svg");
- --kf-kit-panel:url("https://ash-fall.com/assets/knightfall/theme-collections/the-asylum/modular-card-border.svg");
- --kf-kit-frame:url("https://ash-fall.com/assets/knightfall/theme-collections/the-asylum/modular-panel-frame.svg");
+ --kf-kit-scene:url("/assets/knightfall/theme-collections/the-asylum/environment-preview.ui.webp");
+ --kf-kit-backdrop:url("/assets/knightfall/theme-collections/the-asylum/environment-preview.ui.webp");
+ --kf-kit-header:url("/assets/knightfall/theme-collections/the-asylum/header-ornament.svg");
+ --kf-kit-panel:url("/assets/knightfall/theme-collections/the-asylum/modular-card-border.svg");
+ --kf-kit-frame:url("/assets/knightfall/theme-collections/the-asylum/modular-panel-frame.svg");
  --kf-kit-button:var(--kf-kit-panel);
- --kf-kit-divider:url("https://ash-fall.com/assets/knightfall/theme-collections/the-asylum/header.svg");
+ --kf-kit-divider:url("/assets/knightfall/theme-collections/the-asylum/header.svg");
  --kf-kit-emblem:none;
- --kf-kit-corner:url("https://ash-fall.com/assets/knightfall/theme-collections/the-asylum/modular-corner.svg");
+ --kf-kit-corner:url("/assets/knightfall/theme-collections/the-asylum/modular-corner.svg");
  --kf-kit-side-rail:none;
 }
 
@@ -179,15 +179,15 @@ html body[data-kf-theme="arcade_anarchy"]:not(.profile-custom-theme):not(.kf-gam
  --kf-kit-ink:#090b13;
  --kf-kit-depth:#10121e;
  --kf-kit-surface:#251742;
- --kf-kit-scene:url("https://ash-fall.com/assets/knightfall/theme-collections/arcade-anarchy/environment-preview.ui.webp");
- --kf-kit-backdrop:url("https://ash-fall.com/assets/knightfall/theme-collections/arcade-anarchy/environment-preview.ui.webp");
- --kf-kit-header:url("https://ash-fall.com/assets/knightfall/theme-collections/arcade-anarchy/header-ornament.svg");
- --kf-kit-panel:url("https://ash-fall.com/assets/knightfall/theme-collections/arcade-anarchy/modular-card-border.svg");
- --kf-kit-frame:url("https://ash-fall.com/assets/knightfall/theme-collections/arcade-anarchy/modular-panel-frame.svg");
+ --kf-kit-scene:url("/assets/knightfall/theme-collections/arcade-anarchy/environment-preview.ui.webp");
+ --kf-kit-backdrop:url("/assets/knightfall/theme-collections/arcade-anarchy/environment-preview.ui.webp");
+ --kf-kit-header:url("/assets/knightfall/theme-collections/arcade-anarchy/header-ornament.svg");
+ --kf-kit-panel:url("/assets/knightfall/theme-collections/arcade-anarchy/modular-card-border.svg");
+ --kf-kit-frame:url("/assets/knightfall/theme-collections/arcade-anarchy/modular-panel-frame.svg");
  --kf-kit-button:var(--kf-kit-panel);
- --kf-kit-divider:url("https://ash-fall.com/assets/knightfall/theme-collections/arcade-anarchy/header.svg");
+ --kf-kit-divider:url("/assets/knightfall/theme-collections/arcade-anarchy/header.svg");
  --kf-kit-emblem:none;
- --kf-kit-corner:url("https://ash-fall.com/assets/knightfall/theme-collections/arcade-anarchy/modular-corner.svg");
+ --kf-kit-corner:url("/assets/knightfall/theme-collections/arcade-anarchy/modular-corner.svg");
  --kf-kit-side-rail:none;
 }
 
@@ -200,14 +200,14 @@ html body[data-kf-theme="astral_dominion"]:not(.profile-custom-theme):not(.kf-ga
  --kf-kit-ink:#090b13;
  --kf-kit-depth:#10121e;
  --kf-kit-surface:#202044;
- --kf-kit-scene:url("https://ash-fall.com/assets/knightfall/theme-collections/astral-dominion/environment-preview.ui.webp");
- --kf-kit-backdrop:url("https://ash-fall.com/assets/knightfall/theme-collections/astral-dominion/environment-preview.ui.webp");
- --kf-kit-header:url("https://ash-fall.com/assets/knightfall/theme-collections/astral-dominion/header-ornament.svg");
- --kf-kit-panel:url("https://ash-fall.com/assets/knightfall/theme-collections/astral-dominion/modular-card-border.svg");
- --kf-kit-frame:url("https://ash-fall.com/assets/knightfall/theme-collections/astral-dominion/modular-panel-frame.svg");
+ --kf-kit-scene:url("/assets/knightfall/theme-collections/astral-dominion/environment-preview.ui.webp");
+ --kf-kit-backdrop:url("/assets/knightfall/theme-collections/astral-dominion/environment-preview.ui.webp");
+ --kf-kit-header:url("/assets/knightfall/theme-collections/astral-dominion/header-ornament.svg");
+ --kf-kit-panel:url("/assets/knightfall/theme-collections/astral-dominion/modular-card-border.svg");
+ --kf-kit-frame:url("/assets/knightfall/theme-collections/astral-dominion/modular-panel-frame.svg");
  --kf-kit-button:var(--kf-kit-panel);
- --kf-kit-divider:url("https://ash-fall.com/assets/knightfall/theme-collections/astral-dominion/header.svg");
+ --kf-kit-divider:url("/assets/knightfall/theme-collections/astral-dominion/header.svg");
  --kf-kit-emblem:none;
- --kf-kit-corner:url("https://ash-fall.com/assets/knightfall/theme-collections/astral-dominion/modular-corner.svg");
+ --kf-kit-corner:url("/assets/knightfall/theme-collections/astral-dominion/modular-corner.svg");
  --kf-kit-side-rail:none;
 }
