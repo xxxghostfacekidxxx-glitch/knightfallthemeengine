@@ -1,7 +1,7 @@
 /* Legacy forced paint is excluded from original-art presets. Layout remains shared. */
 /* === CANONICAL KNIGHTFALL CHROME: CATHEDRAL ARCHITECTURE === */
 :root{
---kf-cathedral-art:url('/assets/knightfall/obsidian-cathedral.svg');--kf-ceremonial-rule:url('/assets/knightfall/ceremonial-divider.svg');--kf-night:#090b11;--kf-abyss:#0e1018;--kf-velvet:#211721;--kf-bone-light:#fff0db;--kf-gold-light:#f0cf9d;--kf-copper:#c39c7f;--kf-blood-pink:#b75778;--kf-rune-moss:#9cb580;--kf-moonsteel:#9d9eb4;--kf-panel-shadow:0 26px 70px rgba(0,0,0,.65),0 5px 20px rgba(0,0,0,.4);--kf-beveled-edge:linear-gradient(135deg,#ebc4aa85,#9c668247 21%,#3c3046 47%,#d6a58a71 88%,#7651658f)}
+--kf-cathedral-art:url('https://ash-fall.com/assets/knightfall/obsidian-cathedral.svg');--kf-ceremonial-rule:url('https://ash-fall.com/assets/knightfall/ceremonial-divider.svg');--kf-night:#090b11;--kf-abyss:#0e1018;--kf-velvet:#211721;--kf-bone-light:#fff0db;--kf-gold-light:#f0cf9d;--kf-copper:#c39c7f;--kf-blood-pink:#b75778;--kf-rune-moss:#9cb580;--kf-moonsteel:#9d9eb4;--kf-panel-shadow:0 26px 70px rgba(0,0,0,.65),0 5px 20px rgba(0,0,0,.4);--kf-beveled-edge:linear-gradient(135deg,#ebc4aa85,#9c668247 21%,#3c3046 47%,#d6a58a71 88%,#7651658f)}
 body[data-kf-realm="home"]{--kf-realm-metal:#d7ae91;--kf-realm-glow:#b55584;--kf-realm-tint:#342135}
 body[data-kf-realm="madhouse"]{--kf-realm-metal:#e0a4a6;--kf-realm-glow:#c45177;--kf-realm-tint:#30202a}
 body[data-kf-realm="arcade"]{--kf-realm-metal:#d7a888;--kf-realm-glow:#bd538d;--kf-realm-tint:#342034}
@@ -48,10 +48,10 @@ background:linear-gradient(150deg,#28202ef9,#11141cf9 70%)!important;border:1px 
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page) .home-intro{
 min-height:clamp(490px,56vw,720px);padding:clamp(1.7rem,5vw,5rem)!important;border-radius:25px!important}
 body:where(:not([data-kf-art])).home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page) .home-intro{border:1px solid #e2b29a9f!important;background-color:#0b0d16!important;background-image:
-url('/assets/knightfall/gothic-chrome-frame.svg'),
-url('/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),
+url('https://ash-fall.com/assets/knightfall/gothic-chrome-frame.svg'),
+url('https://ash-fall.com/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),
 linear-gradient(90deg,#090b14f7 0%,#131019d0 44%,#15111b54 79%),
-url('/assets/knightfall/obsidian-cathedral.svg')!important;background-size:100% 100%,clamp(220px,34vw,445px) auto,cover,cover!important;background-position:center,right 5% top 13px,center,center 43%!important;background-repeat:no-repeat!important;box-shadow:0 38px 90px #000c,0 0 50px #803e6535,inset 0 0 0 2px #d0a89b36!important}
+url('https://ash-fall.com/assets/knightfall/obsidian-cathedral.svg')!important;background-size:100% 100%,clamp(220px,34vw,445px) auto,cover,cover!important;background-position:center,right 5% top 13px,center,center 43%!important;background-repeat:no-repeat!important;box-shadow:0 38px 90px #000c,0 0 50px #803e6535,inset 0 0 0 2px #d0a89b36!important}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro::before{
 content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(0deg,#06080ddc 0%,transparent 50%)}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro h1{
@@ -80,7 +80,7 @@ body[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):n
 min-height:clamp(240px,26vw,390px)!important;border-radius:23px!important;padding:clamp(1.65rem,3.4vw,3.15rem)!important}
 body:where(:not([data-kf-art]))[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.chaos-glitch-arcade):not(.kf-gameplay-page) [data-kf-art-hero]{
 border:1px solid var(--kf-realm-metal,#d6ae98)!important;box-shadow:var(--kf-panel-shadow),0 0 30px color-mix(in srgb,var(--kf-realm-glow) 28%,transparent),inset 0 0 0 2px #bca18b3a!important;background-image:
-url('/assets/knightfall/gothic-chrome-frame.svg'),
+url('https://ash-fall.com/assets/knightfall/gothic-chrome-frame.svg'),
 linear-gradient(100deg,#0c0e16f7 0%,#17121ce8 42%,#13111b5e 83%),
 var(--kf-art-image)!important;background-size:100% 100%,cover,cover!important;background-position:center,center,center 50%!important;background-repeat:no-repeat!important}
 body[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.chaos-glitch-arcade):not(.kf-gameplay-page) [data-kf-art-hero]::selection{background:#b85a84;color:#fff8df}
@@ -95,8 +95,8 @@ body:where(:not([data-kf-art]))[data-kf-realm]:not(.profile-custom-theme):not(:h
 color:var(--kf-realm-metal,#d3b5a0)!important;letter-spacing:.16em!important}
 body:where(:not([data-kf-art]))[data-kf-realm="foundry"]:not(.profile-custom-theme):not(.kf-gameplay-page) [data-kf-art-hero]{
 background-image:
-url('/assets/knightfall/gothic-chrome-frame.svg'),
-url('/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),
+url('https://ash-fall.com/assets/knightfall/gothic-chrome-frame.svg'),
+url('https://ash-fall.com/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),
 linear-gradient(100deg,#0c0e16f7 0%,#17121ce8 42%,#13111b5e 83%),
 var(--kf-art-image)!important;background-size:100% 100%,clamp(215px,32vw,435px) auto,cover,cover!important;background-position:center,right 4% top 10px,center,center!important}
 body[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page) :is(
@@ -203,11 +203,11 @@ border-top:1px solid #b88e9670!important;background:linear-gradient(115deg,#1413
 body[data-kf-realm]:not(.profile-custom-theme):not(.kf-gameplay-page) :is(#ashfall-support-footer,footer.site-footer) a{
 color:#e9c6a5!important;text-decoration-color:#a46a83!important}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .kf-start-card:nth-child(1){
---kf-start-art:url('/assets/knightfall/gateway-arcade.svg')}
+--kf-start-art:url('https://ash-fall.com/assets/knightfall/gateway-arcade.svg')}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .kf-start-card:nth-child(2){
---kf-start-art:url('/assets/knightfall/gateway-madhouse.svg')}
+--kf-start-art:url('https://ash-fall.com/assets/knightfall/gateway-madhouse.svg')}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .kf-start-card:nth-child(3){
---kf-start-art:url('/assets/knightfall/gateway-pets.svg')}
+--kf-start-art:url('https://ash-fall.com/assets/knightfall/gateway-pets.svg')}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .kf-start-card::after{
 opacity:.72!important;width:74%!important;right:-2%!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 75%)!important;mask-image:linear-gradient(90deg,transparent,#000 75%)!important;filter:drop-shadow(0 0 24px #b9608d44);transition:opacity .28s ease,transform .28s ease}
 body:where(:not([data-kf-art])).home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .kf-start-card::after{
@@ -226,18 +226,18 @@ body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-
 min-height:520px;padding:1.5rem!important;margin-top:.8rem!important;border-radius:19px!important}
 body:where(:not([data-kf-art])).home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro{
 background-image:
-url('/assets/knightfall/gothic-chrome-frame.svg'),
-url('/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),
+url('https://ash-fall.com/assets/knightfall/gothic-chrome-frame.svg'),
+url('https://ash-fall.com/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),
 linear-gradient(0deg,#080a12f7 0%,#11121bc8 62%,#0e10216e 100%),
-url('/assets/knightfall/obsidian-cathedral.svg')!important;background-size:100% 100%,clamp(145px,50vw,260px) auto,cover,auto 100%!important;background-position:center,right 8px top 12px,center,60% center!important}
+url('https://ash-fall.com/assets/knightfall/obsidian-cathedral.svg')!important;background-size:100% 100%,clamp(145px,50vw,260px) auto,cover,auto 100%!important;background-position:center,right 8px top 12px,center,60% center!important}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro h1{font-size:clamp(2.2rem,9.4vw,3.6rem)!important}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro>p{font-size:1rem;line-height:1.55}
 body[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page) [data-kf-art-hero]{
 min-height:230px!important;padding:1.3rem!important;border-radius:17px!important}
 body:where(:not([data-kf-art]))[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page) [data-kf-art-hero]{
-background-image:url('/assets/knightfall/gothic-chrome-frame.svg'),linear-gradient(90deg,#0c0e16f8,#14121dd4 72%,#10121bab),var(--kf-art-image)!important;background-size:100% 100%,cover,auto 100%!important;background-position:center,center,61% center!important}
+background-image:url('https://ash-fall.com/assets/knightfall/gothic-chrome-frame.svg'),linear-gradient(90deg,#0c0e16f8,#14121dd4 72%,#10121bab),var(--kf-art-image)!important;background-size:100% 100%,cover,auto 100%!important;background-position:center,center,61% center!important}
 body:where(:not([data-kf-art]))[data-kf-realm="foundry"]:not(.profile-custom-theme) [data-kf-art-hero]{
-background-image:url('/assets/knightfall/gothic-chrome-frame.svg'),url('/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),linear-gradient(90deg,#0c0e16f8,#14121dd4 72%,#10121bab),var(--kf-art-image)!important;background-size:100% 100%,clamp(145px,42vw,230px) auto,cover,auto 100%!important;background-position:center,right 9px top 10px,center,61% center!important}
+background-image:url('https://ash-fall.com/assets/knightfall/gothic-chrome-frame.svg'),url('https://ash-fall.com/assets/knightfall/winged-skull-crest.svg?v=20261116-alpha2'),linear-gradient(90deg,#0c0e16f8,#14121dd4 72%,#10121bab),var(--kf-art-image)!important;background-size:100% 100%,clamp(145px,42vw,230px) auto,cover,auto 100%!important;background-position:center,right 9px top 10px,center,61% center!important}
 body[data-kf-realm]:not(.profile-custom-theme) [data-kf-art-hero] :is(h1,h2){font-size:clamp(2rem,7.2vw,3.2rem)!important}
 body.home-page:not(.profile-custom-theme):not(:has(#profile[data-theme])) .kf-start-card{min-height:235px}
 body[data-kf-realm]:not(.profile-custom-theme) :is(.kf-start-card,.foundry-card,.directory-group,.quick-card):is(:hover,:focus-within){transform:none}
@@ -290,7 +290,7 @@ body[data-kf-realm="foundry"]:not(.profile-custom-theme) .foundry-public-card im
 @media(prefers-reduced-motion:reduce){
 body[data-kf-realm="foundry"]:not(.profile-custom-theme) .foundry-public-card{transition:none!important;transform:none!important}}
 body[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade){
---kf-vault-art:url('/assets/knightfall/vaulted-cathedral.svg');--kf-rose-art:url('/assets/knightfall/rose-window.svg');--kf-cut-edge:polygon(0 14px,14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px))}
+--kf-vault-art:url('https://ash-fall.com/assets/knightfall/vaulted-cathedral.svg');--kf-rose-art:url('https://ash-fall.com/assets/knightfall/rose-window.svg');--kf-cut-edge:polygon(0 14px,14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px))}
 body:where(:not([data-kf-art]))[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page):not(.chaos-glitch-arcade){
 background-image:linear-gradient(180deg,#090b13f0 0%,#0e0d19e5 33%,#0a0a11f6 72%,#090b12 100%),radial-gradient(ellipse at 82% 14%,color-mix(in srgb,var(--kf-realm-glow,#b55584) 36%,transparent),transparent 56%),var(--kf-vault-art)!important;background-size:cover,cover,cover!important;background-position:center,center,center top!important}
 body:where(:not([data-kf-art]))[data-kf-realm]:not(.profile-custom-theme):not(:has(#profile[data-theme])):not(.kf-gameplay-page) :is(.kf-start-here,.home-activity,.ecosystem-section,.sanctuary-shell>section,.admin-shell>section,.moon-panel,.builder-panel,.messages-shell .conversation-panel,.messages-shell .chat-panel){
