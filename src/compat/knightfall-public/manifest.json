@@ -6,8 +6,8 @@
   "sourceCommit": "8d0bd2735b09406edb13c0c5a246ec660055284b",
   "sourceDirectory": "public/",
   "importedAt": "2026-12-29",
-  "stylesheetCount": 121,
-  "totalBytes": 1337159,
+  "stylesheetCount": 122,
+  "totalBytes": 1341945,
   "destination": "src/compat/knightfall-public/",
   "files": [
     {
@@ -584,6 +584,11 @@
       "path": "social-hub.css",
       "sourceBlobSha": "8ed221c19ce7eac8e2c9ae1805c5ba49bd6997bb",
       "size": 8337
+    },
+    {
+      "path": "textract.css",
+      "sourceBlobSha": "pending-sync-from-knightfall-main",
+      "size": 4786
     },
     {
       "path": "theme-crew-dashboard.css",
