@@ -7,7 +7,7 @@
   "sourceDirectory": "public/",
   "importedAt": "2026-12-30",
   "stylesheetCount": 122,
-  "totalBytes": 1341945,
+  "totalBytes": 1341985,
   "destination": "src/compat/knightfall-public/",
   "files": [
     {
@@ -588,7 +588,7 @@
     {
       "path": "textract.css",
       "sourceBlobSha": "1110416ced28f8af046723498d3aa6857f0ecbc0",
-      "size": 4786
+      "size": 4826
     },
     {
       "path": "theme-crew-dashboard.css",
