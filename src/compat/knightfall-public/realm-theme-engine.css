@@ -9,27 +9,27 @@
 
 /* Every realm has its own motif, but all presets still control shared colors. */
 html body[data-kf-theme-scope="madhouse"]:not(.profile-custom-theme):not(.kf-gameplay-page){
- --kf-domain-art:url('/assets/knightfall/realm-madhouse.svg');
+ --kf-domain-art:url('https://ash-fall.com/assets/knightfall/realm-madhouse.svg');
  --kf-domain-ornament:#8f3444;
  --kf-domain-name:"THE MADHOUSE";
 }
 html body[data-kf-theme-scope="arcade"]:not(.profile-custom-theme):not(.kf-gameplay-page):not(.chaos-glitch-arcade){
- --kf-domain-art:url('/assets/knightfall/realm-arcade.svg');
+ --kf-domain-art:url('https://ash-fall.com/assets/knightfall/realm-arcade.svg');
  --kf-domain-ornament:#d18237;
  --kf-domain-name:"CHAOS CARTRIDGE";
 }
 html body[data-kf-theme-scope="chaosphere"]:not(.profile-custom-theme):not(.kf-gameplay-page){
- --kf-domain-art:url('/assets/knightfall/realm-messages.svg');
+ --kf-domain-art:url('https://ash-fall.com/assets/knightfall/realm-messages.svg');
  --kf-domain-ornament:#7971c8;
  --kf-domain-name:"CHAOSPHERE";
 }
 html body[data-kf-theme-scope="admin"]:not(.profile-custom-theme):not(.kf-gameplay-page){
- --kf-domain-art:url('/assets/knightfall/realm-god.svg');
+ --kf-domain-art:url('https://ash-fall.com/assets/knightfall/realm-god.svg');
  --kf-domain-ornament:#c9a56a;
  --kf-domain-name:"EYE OF CHAOS";
 }
 html body[data-kf-theme-scope="sanctum"]:not(.profile-custom-theme):not(.kf-gameplay-page){
- --kf-domain-art:url('/assets/knightfall/realm-moon.svg');
+ --kf-domain-art:url('https://ash-fall.com/assets/knightfall/realm-moon.svg');
  --kf-domain-ornament:#a99acb;
  --kf-domain-name:"CELESTIAL SANCTUM";
 }
@@ -58,12 +58,12 @@ body.theme-crew-page .theme-crew-hint{max-width:76ch;line-height:1.5}
 
 /* Miss Chaos visual subthemes are part of the canonical realm engine.
    Each choice only affects her surfaces, never site chrome or member content. */
-#miss-chaos-presence{--mc-realm-accent:#b49aff;--mc-realm-glow:#aa64ff55;--mc-realm-font:system-ui,sans-serif;--mc-realm-art:url("/assets/knightfall/chaosphere/obsidian-panel.svg")}
-#miss-chaos-presence[data-mc-theme="hellfire"]{--mc-realm-accent:#ff8b4a;--mc-realm-glow:#fa4c3455;--mc-realm-font:Impact,"Arial Narrow",sans-serif;--mc-realm-art:url("/assets/knightfall/chaosphere/hellfire-panel.svg")}
-#miss-chaos-presence[data-mc-theme="egypt"]{--mc-realm-accent:#e9c477;--mc-realm-glow:#2dc6b455;--mc-realm-font:Georgia,serif;--mc-realm-art:url("/assets/knightfall/chaosphere/egypt-panel.svg")}
-#miss-chaos-presence[data-mc-theme="mustafar"]{--mc-realm-accent:#f36d42;--mc-realm-glow:#ff3e2255;--mc-realm-font:Impact,"Arial Narrow",sans-serif;--mc-realm-art:url("/assets/knightfall/chaosphere/mustafar-panel.svg")}
-#miss-chaos-presence[data-mc-theme="korriban"]{--mc-realm-accent:#d6a76f;--mc-realm-glow:#c9365455;--mc-realm-font:"Arial Black",system-ui,sans-serif;--mc-realm-art:url("/assets/knightfall/chaosphere/korriban-panel.svg")}
-#miss-chaos-presence[data-mc-theme="vader"]{--mc-realm-accent:#ed626c;--mc-realm-glow:#b2203555;--mc-realm-font:"Arial Black",system-ui,sans-serif;--mc-realm-art:url("/assets/knightfall/chaosphere/vader-panel.svg")}
+#miss-chaos-presence{--mc-realm-accent:#b49aff;--mc-realm-glow:#aa64ff55;--mc-realm-font:system-ui,sans-serif;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/chaosphere/obsidian-panel.svg")}
+#miss-chaos-presence[data-mc-theme="hellfire"]{--mc-realm-accent:#ff8b4a;--mc-realm-glow:#fa4c3455;--mc-realm-font:Impact,"Arial Narrow",sans-serif;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/chaosphere/hellfire-panel.svg")}
+#miss-chaos-presence[data-mc-theme="egypt"]{--mc-realm-accent:#e9c477;--mc-realm-glow:#2dc6b455;--mc-realm-font:Georgia,serif;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/chaosphere/egypt-panel.svg")}
+#miss-chaos-presence[data-mc-theme="mustafar"]{--mc-realm-accent:#f36d42;--mc-realm-glow:#ff3e2255;--mc-realm-font:Impact,"Arial Narrow",sans-serif;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/chaosphere/mustafar-panel.svg")}
+#miss-chaos-presence[data-mc-theme="korriban"]{--mc-realm-accent:#d6a76f;--mc-realm-glow:#c9365455;--mc-realm-font:"Arial Black",system-ui,sans-serif;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/chaosphere/korriban-panel.svg")}
+#miss-chaos-presence[data-mc-theme="vader"]{--mc-realm-accent:#ed626c;--mc-realm-glow:#b2203555;--mc-realm-font:"Arial Black",system-ui,sans-serif;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/chaosphere/vader-panel.svg")}
 #miss-chaos-presence #miss-chaos-window{border-color:var(--mc-realm-accent);box-shadow:0 12px 60px var(--mc-realm-glow),0 24px 70px #0009;background-image:linear-gradient(150deg,#0b0913ed,#120d18f5),var(--mc-realm-art);background-size:cover;border-radius:26px}
 #miss-chaos-presence .mc-head{border-radius:23px 23px 12px 12px}
 #miss-chaos-presence .mc-head-copy strong{font-family:var(--mc-realm-font);letter-spacing:.04em;color:var(--mc-realm-accent)}
@@ -76,7 +76,7 @@ body.theme-crew-page .theme-crew-hint{max-width:76ch;line-height:1.5}
 /* Miss Chaos realm page uses the same canonical CSS engine. */
 
 .mc-realm-shell{width:min(1120px,94vw);margin:2rem auto 5rem}
-.mc-realm-hero{padding:clamp(1.5rem,5vw,3.5rem);border:1px solid var(--kf-accent,#a98ad6);border-radius:32px;background:linear-gradient(125deg,#1b1026ed,#080b14ef),url('/assets/knightfall/chaosphere/egypt-panel.svg') center/cover;box-shadow:0 24px 70px #0008}
+.mc-realm-hero{padding:clamp(1.5rem,5vw,3.5rem);border:1px solid var(--kf-accent,#a98ad6);border-radius:32px;background:linear-gradient(125deg,#1b1026ed,#080b14ef),url('https://ash-fall.com/assets/knightfall/chaosphere/egypt-panel.svg') center/cover;box-shadow:0 24px 70px #0008}
 .mc-realm-hero h1{font-size:clamp(2rem,5vw,4rem);margin:.2rem 0}.mc-realm-hero p{max-width:65ch;line-height:1.6}
 .mc-realm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.1rem;margin-top:1.5rem}
 .mc-realm-card{display:flex;flex-direction:column;gap:.6rem;min-height:190px;padding:1.4rem;border:1px solid #c3a4d34d;border-radius:24px;background:linear-gradient(150deg,#24182b,#0d101a);text-decoration:none;color:#f7eaf8;transition:transform .2s,border-color .2s}
@@ -102,15 +102,15 @@ body.theme-crew-page .theme-crew-hint{max-width:76ch;line-height:1.5}
 @media(max-width:700px){#workshop .kf-foundry-portals{grid-template-columns:1fr}#workshop .kf-foundry-portals a{min-height:56px}#workshop .kf-foundry-zone>summary{padding:1rem 1.1rem}}
 
 /* Miss Chaos: ten independent component themes. One canonical CSS owner. */
-#miss-chaos-presence[data-mc-theme="hex"],body[data-mc-realm-theme="hex"]{--mc-realm-accent:#20f4d6;--mc-realm-glow:#00e7c85e;--mc-realm-art:url("/assets/knightfall/miss-chaos/hex-sigil.svg?v=20261203-unicursal1");--mc-realm-frame:url("/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="anarchy"],body[data-mc-realm-theme="anarchy"]{--mc-realm-accent:#ff304a;--mc-realm-glow:#ff18395e;--mc-realm-art:url("/assets/knightfall/miss-chaos/anarchy-sigil.svg?v=20261121-art2");--mc-realm-frame:url("/assets/knightfall/miss-chaos/anarchy-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="chaos"],body[data-mc-realm-theme="chaos"]{--mc-realm-accent:#adff18;--mc-realm-glow:#9dfb005e;--mc-realm-art:url("/assets/knightfall/miss-chaos/chaos-sigil.svg?v=20261121-art2");--mc-realm-frame:url("/assets/knightfall/miss-chaos/chaos-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="blood"],body[data-mc-realm-theme="blood"]{--mc-realm-accent:#f6f6f6;--mc-realm-glow:#c7163e5e;--mc-realm-art:url("/assets/knightfall/miss-chaos/blood-sigil.svg?v=20261121-art2");--mc-realm-frame:url("/assets/knightfall/miss-chaos/blood-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="obsidian"]{--mc-realm-frame:url("/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="hellfire"],#miss-chaos-presence[data-mc-theme="mustafar"]{--mc-realm-frame:url("/assets/knightfall/miss-chaos/anarchy-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="egypt"]{--mc-realm-frame:url("/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="korriban"]{--mc-realm-frame:url("/assets/knightfall/miss-chaos/chaos-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="vader"]{--mc-realm-frame:url("/assets/knightfall/miss-chaos/blood-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="hex"],body[data-mc-realm-theme="hex"]{--mc-realm-accent:#20f4d6;--mc-realm-glow:#00e7c85e;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-sigil.svg?v=20261203-unicursal1");--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="anarchy"],body[data-mc-realm-theme="anarchy"]{--mc-realm-accent:#ff304a;--mc-realm-glow:#ff18395e;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/anarchy-sigil.svg?v=20261121-art2");--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/anarchy-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="chaos"],body[data-mc-realm-theme="chaos"]{--mc-realm-accent:#adff18;--mc-realm-glow:#9dfb005e;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/chaos-sigil.svg?v=20261121-art2");--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/chaos-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="blood"],body[data-mc-realm-theme="blood"]{--mc-realm-accent:#f6f6f6;--mc-realm-glow:#c7163e5e;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/blood-sigil.svg?v=20261121-art2");--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/blood-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="obsidian"]{--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="hellfire"],#miss-chaos-presence[data-mc-theme="mustafar"]{--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/anarchy-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="egypt"]{--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="korriban"]{--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/chaos-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="vader"]{--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/blood-portrait-frame.svg?v=20261121-art2")}
 #miss-chaos-presence .mc-head>img{position:relative;border-radius:50%;padding:7px;border:2px solid var(--mc-realm-accent,#b49aff);box-shadow:0 0 22px var(--mc-realm-glow,#aa64ff55);background:linear-gradient(135deg,#0b1014,#17101c)}
 #miss-chaos-presence .mc-head>img{outline:3px solid var(--mc-realm-accent,#b49aff);outline-offset:3px}
 #miss-chaos-presence .mc-head{border-bottom:1px solid var(--mc-realm-accent,#b49aff);background-image:linear-gradient(125deg,#080b10e8,#141018ef),var(--mc-realm-art);background-position:center,right center;background-size:cover,auto 180%}
@@ -128,7 +128,7 @@ body[data-mc-realm-theme] .mc-realm-theme-picker select{padding:.65rem 1rem;bord
 
 #miss-chaos-presence .mc-portrait-frame{position:relative;display:inline-grid;place-items:center;flex:0 0 auto;width:64px;height:64px;isolation:isolate}
 #miss-chaos-presence .mc-portrait-frame>img{width:72%;height:72%;object-fit:cover;border-radius:50%;position:relative;z-index:1}
-#miss-chaos-presence .mc-portrait-frame::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:var(--mc-realm-frame,url("/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")) center/contain no-repeat;filter:drop-shadow(0 0 5px var(--mc-realm-glow,#aa64ff55))}
+#miss-chaos-presence .mc-portrait-frame::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:var(--mc-realm-frame,url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")) center/contain no-repeat;filter:drop-shadow(0 0 5px var(--mc-realm-glow,#aa64ff55))}
 
 /* Full Miss Chaos chat shares the same scoped theme selection as her realm. */
 body.chaos-page[data-mc-realm-theme] .chaos-shell{--mc-chat-accent:var(--mc-realm-accent,#b49aff)}
@@ -141,8 +141,8 @@ body.chaos-page[data-mc-realm-theme] .mc-full-theme-label select{min-height:42px
 body.chaos-page[data-mc-realm-theme] .chaos-shell .message{border-radius:18px}
 
 /* Astral Abyss: celestial navigation, galaxy mist and black-hole accretion. */
-#miss-chaos-presence[data-mc-theme="astral"],body[data-mc-realm-theme="astral"]{--mc-realm-accent:#a9d8ff;--mc-realm-glow:#7474ff80;--mc-realm-art:url("/assets/knightfall/miss-chaos/astral-realm.svg");--mc-realm-frame:url("/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
-#miss-chaos-presence[data-mc-theme="inferno"],body[data-mc-realm-theme="inferno"]{--mc-realm-accent:#ff9c39;--mc-realm-glow:#f64b2280;--mc-realm-art:url("/assets/knightfall/miss-chaos/inferno-realm.svg");--mc-realm-frame:url("/assets/knightfall/miss-chaos/anarchy-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="astral"],body[data-mc-realm-theme="astral"]{--mc-realm-accent:#a9d8ff;--mc-realm-glow:#7474ff80;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/astral-realm.svg");--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="inferno"],body[data-mc-realm-theme="inferno"]{--mc-realm-accent:#ff9c39;--mc-realm-glow:#f64b2280;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/inferno-realm.svg");--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/anarchy-portrait-frame.svg?v=20261121-art2")}
 #miss-chaos-presence[data-mc-theme="astral"] #miss-chaos-window,#miss-chaos-presence[data-mc-theme="inferno"] #miss-chaos-window{background-image:linear-gradient(145deg,#060a16ed,#100e19ee),var(--mc-realm-art);background-size:cover,cover;background-position:center}
 #miss-chaos-presence[data-mc-theme="astral"] .mc-portrait-frame::after,#miss-chaos-presence[data-mc-theme="inferno"] .mc-portrait-frame::after{filter:drop-shadow(0 0 8px var(--mc-realm-accent))}
 .kf-trouble-controls{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:.75rem 0;padding:.75rem 1rem;border:1px solid #e7a34d66;border-radius:16px;background:linear-gradient(110deg,#1b121b,#10141c);color:#f8e8d2}
@@ -150,28 +150,28 @@ body.chaos-page[data-mc-realm-theme] .chaos-shell .message{border-radius:18px}
 @media(max-width:600px){.kf-trouble-controls{margin:.5rem;padding:.65rem}.kf-trouble-control-note{width:100%}}
 
 /* Member-owned full profile themes. Do not overwrite user-chosen accent. */
-#profile[data-theme="hex"],.profile-page [data-theme="hex"]{--kf-member-theme-accent:#00ffe4;--kf-member-theme-art:url("/assets/knightfall/miss-chaos/hex-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
+#profile[data-theme="hex"],.profile-page [data-theme="hex"]{--kf-member-theme-accent:#00ffe4;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
 #profile[data-theme="hex"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="hex"] :is(.profile-card,.profile-section,.profile-panel){border-color:#00ffe466;box-shadow:0 12px 32px #0005}
-#profile[data-theme="anarchy"],.profile-page [data-theme="anarchy"]{--kf-member-theme-accent:#ff173d;--kf-member-theme-art:url("/assets/knightfall/miss-chaos/anarchy-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
+#profile[data-theme="anarchy"],.profile-page [data-theme="anarchy"]{--kf-member-theme-accent:#ff173d;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/anarchy-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
 #profile[data-theme="anarchy"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="anarchy"] :is(.profile-card,.profile-section,.profile-panel){border-color:#ff173d66;box-shadow:0 12px 32px #0005}
-#profile[data-theme="chaos"],.profile-page [data-theme="chaos"]{--kf-member-theme-accent:#b5ff00;--kf-member-theme-art:url("/assets/knightfall/miss-chaos/chaos-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
+#profile[data-theme="chaos"],.profile-page [data-theme="chaos"]{--kf-member-theme-accent:#b5ff00;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/chaos-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
 #profile[data-theme="chaos"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="chaos"] :is(.profile-card,.profile-section,.profile-panel){border-color:#b5ff0066;box-shadow:0 12px 32px #0005}
-#profile[data-theme="blood"],.profile-page [data-theme="blood"]{--kf-member-theme-accent:#f2e9e9;--kf-member-theme-art:url("/assets/knightfall/miss-chaos/blood-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
+#profile[data-theme="blood"],.profile-page [data-theme="blood"]{--kf-member-theme-accent:#f2e9e9;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/blood-sigil.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
 #profile[data-theme="blood"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="blood"] :is(.profile-card,.profile-section,.profile-panel){border-color:#f2e9e966;box-shadow:0 12px 32px #0005}
-#profile[data-theme="astral"],.profile-page [data-theme="astral"]{--kf-member-theme-accent:#a9d8ff;--kf-member-theme-art:url("/assets/knightfall/miss-chaos/astral-realm.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
+#profile[data-theme="astral"],.profile-page [data-theme="astral"]{--kf-member-theme-accent:#a9d8ff;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/astral-realm.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
 #profile[data-theme="astral"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="astral"] :is(.profile-card,.profile-section,.profile-panel){border-color:#a9d8ff66;box-shadow:0 12px 32px #0005}
-#profile[data-theme="inferno"],.profile-page [data-theme="inferno"]{--kf-member-theme-accent:#ff9c39;--kf-member-theme-art:url("/assets/knightfall/miss-chaos/inferno-realm.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
+#profile[data-theme="inferno"],.profile-page [data-theme="inferno"]{--kf-member-theme-accent:#ff9c39;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/inferno-realm.svg");background-image:linear-gradient(155deg,#090c14ee,#11101bea),var(--kf-member-theme-art);background-size:cover,clamp(160px,35vw,460px);background-position:center,top right;background-repeat:no-repeat;color:#f6f1f8}
 #profile[data-theme="inferno"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="inferno"] :is(.profile-card,.profile-section,.profile-panel){border-color:#ff9c3966;box-shadow:0 12px 32px #0005}
 #profile[data-theme="astral"],.profile-page [data-theme="astral"]{background-color:#060a27}#profile[data-theme="inferno"],.profile-page [data-theme="inferno"]{background-color:#1a060a}
 
 /* Original family duo themes, scoped to the user's profile selection. */
-#profile[data-theme="boogie-minion"],.profile-page [data-theme="boogie-minion"]{--kf-member-theme-accent:#ff3aa9;--kf-member-theme-art:url("/assets/knightfall/themes/boogie-minion-realm.svg");background:linear-gradient(155deg,#0d0719cc,#190920a8),var(--kf-member-theme-art) center/cover no-repeat;color:#fff0f9}
-#profile[data-theme="villain-eddie"],.profile-page [data-theme="villain-eddie"]{--kf-member-theme-accent:#d54aff;--kf-member-theme-art:url("/assets/knightfall/themes/villain-eddie-realm.svg");background:linear-gradient(155deg,#12091acc,#1a0817a8),var(--kf-member-theme-art) center/cover no-repeat;color:#fff1f6}
+#profile[data-theme="boogie-minion"],.profile-page [data-theme="boogie-minion"]{--kf-member-theme-accent:#ff3aa9;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/themes/boogie-minion-realm.svg");background:linear-gradient(155deg,#0d0719cc,#190920a8),var(--kf-member-theme-art) center/cover no-repeat;color:#fff0f9}
+#profile[data-theme="villain-eddie"],.profile-page [data-theme="villain-eddie"]{--kf-member-theme-accent:#d54aff;--kf-member-theme-art:url("https://ash-fall.com/assets/knightfall/themes/villain-eddie-realm.svg");background:linear-gradient(155deg,#12091acc,#1a0817a8),var(--kf-member-theme-art) center/cover no-repeat;color:#fff1f6}
 #profile[data-theme="boogie-minion"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="boogie-minion"] :is(.profile-card,.profile-section,.profile-panel){border-color:#ff3aa988;box-shadow:0 10px 35px #ff3aa920}
 #profile[data-theme="villain-eddie"] :is(.profile-card,.profile-section,.profile-panel),.profile-page [data-theme="villain-eddie"] :is(.profile-card,.profile-section,.profile-panel){border-color:#d54aff88;box-shadow:0 10px 35px #d54aff20}
 
 /* Bubblegum Havoc is an independent Miss Chaos preset, not a global site theme. */
-#miss-chaos-presence[data-mc-theme="bubblegum-havoc"],body[data-mc-realm-theme="bubblegum-havoc"]{--mc-realm-accent:#ff91ce;--mc-realm-glow:#f56ab75a;--mc-realm-font:system-ui,sans-serif;--mc-realm-art:url("/assets/knightfall/miss-chaos/bubblegum-realm.svg");--mc-realm-frame:url("/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
+#miss-chaos-presence[data-mc-theme="bubblegum-havoc"],body[data-mc-realm-theme="bubblegum-havoc"]{--mc-realm-accent:#ff91ce;--mc-realm-glow:#f56ab75a;--mc-realm-font:system-ui,sans-serif;--mc-realm-art:url("https://ash-fall.com/assets/knightfall/miss-chaos/bubblegum-realm.svg");--mc-realm-frame:url("https://ash-fall.com/assets/knightfall/miss-chaos/hex-portrait-frame.svg?v=20261121-art2")}
 
 /* Homepage component paint is owned by the published realm theme engine. */
 html body.home-page[data-kf-theme]:not(.profile-custom-theme):not(.kf-gameplay-page) {
