@@ -8,31 +8,31 @@
  --cs-display:"Trebuchet MS",system-ui,sans-serif;--cs-body:system-ui,sans-serif}
 :where(.messages-shell,#kf-chat-heads,.cs-roaming-imp):is([data-cs-theme="obsidian"]){
  --cs-key:#ff8ed0;--cs-depth:#10121f;--cs-surface:#19172c;--cs-own-a:#a348a2;--cs-own-b:#51428d;--cs-recv-a:#29283e;--cs-recv-b:#202438;
- --cs-panel-art:url("/assets/knightfall/chaosphere/obsidian-panel.svg");--cs-list-art:url("/assets/knightfall/chaosphere/obsidian-chat.svg");
+ --cs-panel-art:url("https://ash-fall.com/assets/knightfall/chaosphere/obsidian-panel.svg");--cs-list-art:url("https://ash-fall.com/assets/knightfall/chaosphere/obsidian-chat.svg");
 }
 :where(.messages-shell,#kf-chat-heads,.cs-roaming-imp):is([data-cs-theme="hellfire"]){
  --cs-key:#ff6b22;--cs-depth:#180d12;--cs-surface:#24131a;--cs-own-a:#ec4a16;--cs-own-b:#8c1718;--cs-recv-a:#392126;--cs-recv-b:#211b24;
- --cs-panel-art:url("/assets/knightfall/chaosphere/hellfire-panel.svg");--cs-list-art:url("/assets/knightfall/chaosphere/hellfire-chat.svg");
+ --cs-panel-art:url("https://ash-fall.com/assets/knightfall/chaosphere/hellfire-panel.svg");--cs-list-art:url("https://ash-fall.com/assets/knightfall/chaosphere/hellfire-chat.svg");
  --cs-display:Impact,"Arial Narrow",sans-serif;
 }
 :where(.messages-shell,#kf-chat-heads,.cs-roaming-imp):is([data-cs-theme="egypt"],[data-cs-theme="inherit"][data-cs-preset="egyptian_eclipse"]){
  --cs-key:#e6c176;--cs-depth:#101d25;--cs-surface:#162c32;--cs-own-a:#aa7b32;--cs-own-b:#58402d;--cs-recv-a:#24383b;--cs-recv-b:#16252d;
- --cs-panel-art:url("/assets/knightfall/chaosphere/egypt-panel.svg");--cs-list-art:url("/assets/knightfall/chaosphere/egypt-chat.svg");
+ --cs-panel-art:url("https://ash-fall.com/assets/knightfall/chaosphere/egypt-panel.svg");--cs-list-art:url("https://ash-fall.com/assets/knightfall/chaosphere/egypt-chat.svg");
  --cs-display:Georgia,"Palatino Linotype",serif;
 }
 :where(.messages-shell,#kf-chat-heads,.cs-roaming-imp):is([data-cs-theme="mustafar"],[data-cs-theme="inherit"][data-cs-preset="mustafar_forge"]){
  --cs-key:#ff5634;--cs-depth:#100f15;--cs-surface:#20171c;--cs-own-a:#ba341b;--cs-own-b:#571c1a;--cs-recv-a:#302529;--cs-recv-b:#181a20;
- --cs-panel-art:url("/assets/knightfall/chaosphere/mustafar-panel.svg");--cs-list-art:url("/assets/knightfall/chaosphere/mustafar-chat.svg");
+ --cs-panel-art:url("https://ash-fall.com/assets/knightfall/chaosphere/mustafar-panel.svg");--cs-list-art:url("https://ash-fall.com/assets/knightfall/chaosphere/mustafar-chat.svg");
  --cs-display:Impact,"Arial Narrow",sans-serif;
 }
 :where(.messages-shell,#kf-chat-heads,.cs-roaming-imp):is([data-cs-theme="korriban"],[data-cs-theme="inherit"][data-cs-preset="korriban_necropolis"]){
  --cs-key:#dd8790;--cs-depth:#14121d;--cs-surface:#231b28;--cs-own-a:#9d3c45;--cs-own-b:#502334;--cs-recv-a:#2e2834;--cs-recv-b:#1a1723;
- --cs-panel-art:url("/assets/knightfall/chaosphere/korriban-panel.svg");--cs-list-art:url("/assets/knightfall/chaosphere/korriban-chat.svg");
+ --cs-panel-art:url("https://ash-fall.com/assets/knightfall/chaosphere/korriban-panel.svg");--cs-list-art:url("https://ash-fall.com/assets/knightfall/chaosphere/korriban-chat.svg");
  --cs-display:"Arial Black",system-ui,sans-serif;
 }
 :where(.messages-shell,#kf-chat-heads,.cs-roaming-imp):is([data-cs-theme="vader"],[data-cs-theme="inherit"][data-cs-preset="dark_lord_ascendant"]){
  --cs-key:#ff4354;--cs-depth:#0b0c10;--cs-surface:#17191f;--cs-own-a:#a52d3c;--cs-own-b:#461722;--cs-recv-a:#262b34;--cs-recv-b:#15171d;
- --cs-panel-art:url("/assets/knightfall/chaosphere/vader-panel.svg");--cs-list-art:url("/assets/knightfall/chaosphere/vader-chat.svg");
+ --cs-panel-art:url("https://ash-fall.com/assets/knightfall/chaosphere/vader-panel.svg");--cs-list-art:url("https://ash-fall.com/assets/knightfall/chaosphere/vader-chat.svg");
  --cs-display:"Arial Black",system-ui,sans-serif;
 }
 :where(.messages-shell,#kf-chat-heads,.cs-roaming-imp)[data-cs-theme="inherit"][data-cs-preset="blood_moon"]{--cs-key:#e89aac;--cs-depth:#1b0e18;--cs-surface:#361625}
