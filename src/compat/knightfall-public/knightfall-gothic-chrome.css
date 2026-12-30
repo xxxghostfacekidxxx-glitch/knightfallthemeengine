@@ -27,7 +27,7 @@ background:linear-gradient(90deg,transparent,#984557 23%,#b99e79 48%,#778a79 75%
 display:inline-flex;align-items:center;white-space:nowrap;font:900 clamp(.95rem,1.8vw,1.28rem)/1.1 Georgia,"Times New Roman",serif;text-decoration:none}
 :where(body:not([data-kf-art])) .kf-brand{color:var(--kf-bone)!important;letter-spacing:.04em!important;text-shadow:0 2px 7px #0009!important}
 .kf-brand::before{
-content:"";display:inline-block;flex:none;width:clamp(34px,3.5vw,46px);height:clamp(34px,3.5vw,46px);margin-right:.5rem;background:url("/icons/knightfall-crest-192.png") center/contain no-repeat;filter:drop-shadow(0 3px 6px #000a)}
+content:"";display:inline-block;flex:none;width:clamp(34px,3.5vw,46px);height:clamp(34px,3.5vw,46px);margin-right:.5rem;background:url("https://ash-fall.com/icons/knightfall-crest-192.png") center/contain no-repeat;filter:drop-shadow(0 3px 6px #000a)}
 :where(body:not([data-kf-art])) .kf-brand b{color:#d6b0a7!important}.kf-brand::after{display:none!important}
 .kf-header :where(.kf-nav a,.kf-nav-group>summary,.kf-nav-toggle){border-radius:9px}
 :where(body:not([data-kf-art])) .kf-header :where(.kf-nav a,.kf-nav-group>summary,.kf-nav-toggle){color:#e3d7ce!important}
@@ -107,7 +107,7 @@ background:radial-gradient(circle at 93% 3%,rgba(149,73,92,.18),transparent 46%)
 linear-gradient(120deg,#29202b,#14191d)!important
 }
 body:not(.profile-custom-theme):not(:has(#profile[data-theme])) .cartridge-hero::after{
-content:"";position:absolute;pointer-events:none;z-index:-1;right:clamp(-70px,-2vw,0px);top:50%;transform:translateY(-50%);width:min(31vw,230px);height:min(31vw,230px);background:url("/icons/knightfall-crest-512.png") center/contain no-repeat;opacity:.20;filter:saturate(.70)}
+content:"";position:absolute;pointer-events:none;z-index:-1;right:clamp(-70px,-2vw,0px);top:50%;transform:translateY(-50%);width:min(31vw,230px);height:min(31vw,230px);background:url("https://ash-fall.com/icons/knightfall-crest-512.png") center/contain no-repeat;opacity:.20;filter:saturate(.70)}
 body:where(:not([data-kf-art])):not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro h1{color:#f3e7d9!important}
 body:where(:not([data-kf-art])):not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro h1 span{color:#dbac9a!important}
 body:where(:not([data-kf-art])):not(.profile-custom-theme):not(:has(#profile[data-theme])) .home-intro p{color:#d0c3bc!important}
